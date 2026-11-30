@@ -1113,6 +1113,19 @@
     "query": "13204 Country Club DR SW Lakewood WA 98498 United States Lakewood 98498",
     "status": "ok"
   },
+  "1321 martin luther king jr way tacoma wa 98405 united states tacoma 98405": {
+    "formatted_address": "1321 M.L.K. Jr Way, Tacoma, WA 98405, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:51Z",
+    "latitude": 47.24932339999999,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4507658,
+    "place_id": "ChIJWQ9JNw1VkFQRKXEu6TEpISg",
+    "provider": "google_geocoding",
+    "query": "1321 Martin Luther King Jr WAY Tacoma WA 98405 United States Tacoma 98405",
+    "status": "ok"
+  },
   "13322 pacific ave s parkland wa 98444 united states parkland 98444": {
     "formatted_address": "13322 Pacific Ave S, Tacoma, WA 98444, USA",
     "geocode_precision": "rooftop",
@@ -1467,6 +1480,19 @@
     "query": "15805 Pacific AVE S Tacoma WA 98444 United States Tacoma 98444",
     "status": "ok"
   },
+  "15807 pacific ave s tacoma wa 98444 united states tacoma 98444": {
+    "formatted_address": "15807 Pacific Ave S, Tacoma, WA 98444, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.11278679999999,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4343235,
+    "place_id": "ChIJceMM1LoDkVQRHFZI_A8hjPA",
+    "provider": "google_geocoding",
+    "query": "15807 Pacific AVE S Tacoma WA 98444 United States Tacoma 98444",
+    "status": "ok"
+  },
   "16116 meridian e ste e puyallup wa 98375 united states puyallup 98375": {
     "formatted_address": "16116 Meridian E Ste E, Puyallup, WA 98375, USA",
     "geocode_precision": "rooftop",
@@ -1615,6 +1641,19 @@
     "place_id": "ChIJNS7IlbwIkVQRhrMdXnfcaak",
     "provider": "google_geocoding",
     "query": "1700 Palisade BLVD Dupont WA 98327 United States Dupont 98327",
+    "status": "ok"
+  },
+  "17008 forest canyon rd e #3 lake tapps wa 98391 united states lake tapps 98391": {
+    "formatted_address": "17008 Forest Canyon Rd E #3, Bonney Lake, WA 98391, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2287429,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2023309,
+    "place_id": "EjcxNzAwOCBGb3Jlc3QgQ2FueW9uIFJkIEUgIzMsIEJvbm5leSBMYWtlLCBXQSA5ODM5MSwgVVNBIh0aGwoWChQKEgkHjL4G8PmQVBFtdLYhN7-xRBIBMw",
+    "provider": "google_geocoding",
+    "query": "17008 Forest Canyon RD E #3 Lake Tapps WA 98391 United States Lake Tapps 98391",
     "status": "ok"
   },
   "1701 division ave tacoma wa 98403 united states tacoma 98403": {
@@ -1935,6 +1974,19 @@
     "place_id": "ChIJA8hgHzsAkVQRkw2IWfk1PaA",
     "provider": "google_geocoding",
     "query": "1919 S 72nd St Tacoma WA 98408 United States Tacoma 98408",
+    "status": "ok"
+  },
+  "1924 pacific ave tacoma wa 98402 tacoma 98402": {
+    "formatted_address": "Cherry Parkes (CP), 1924 Pacific Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2442009,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4367802,
+    "place_id": "ChIJ1RzhMXdVkFQRiYwhpINprqk",
+    "provider": "google_geocoding",
+    "query": "1924 Pacific Ave Tacoma WA 98402 Tacoma 98402",
     "status": "ok"
   },
   "1924 pacific ave tacoma wa 98402 united states tacoma 98402": {
@@ -2496,6 +2548,19 @@
     "place_id": "ChIJRQa1plcckVQRqWuTklQaWPQ",
     "provider": "google_geocoding",
     "query": "23518 70th Ave E Graham WA 98338 United States Graham 98338",
+    "status": "ok"
+  },
+  "2401 pacific ave tacoma wa 98402 tacoma 98402": {
+    "formatted_address": "2401 Pacific Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2398546,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4352686,
+    "place_id": "ChIJDyr8sntVkFQR_8X3vv_0Dsk",
+    "provider": "google_geocoding",
+    "query": "2401 Pacific Ave Tacoma WA 98402 Tacoma 98402",
     "status": "ok"
   },
   "2401 pacific ave tacoma wa 98402 united states tacoma 98402": {
@@ -3928,6 +3993,19 @@
     "place_id": "ChIJa5IisjRTkFQRVG22NnpsLcU",
     "provider": "google_geocoding",
     "query": "4747 Point Fosdick DR #600 Gig Harbor WA 98335 United States Gig Harbor 98335",
+    "status": "ok"
+  },
+  "4747 point fosdick dr gig harbor wa 98335 gig harbor 98335": {
+    "formatted_address": "4747 Point Fosdick Dr, Gig Harbor, WA 98335, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:50Z",
+    "latitude": 47.3009918,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5753875,
+    "place_id": "ChIJ1fxrsDRTkFQRLPVp6qbRD3A",
+    "provider": "google_geocoding",
+    "query": "4747 Point Fosdick Dr Gig Harbor WA 98335 Gig Harbor 98335",
     "status": "ok"
   },
   "4747 point fosdick dr ste 200 gig harbor wa 98335 united states gig harbor 98335": {
@@ -5662,6 +5740,19 @@
     "place_id": "ChIJHxzhn7EBkVQRzdqcMejUS-w",
     "provider": "google_geocoding",
     "query": "9318 S STEELE ST Tacoma WA 98444 Tacoma 98444",
+    "status": "ok"
+  },
+  "9401 farwest dr sw lakewood wa 98498 united states lakewood 98498": {
+    "formatted_address": "Sunrise Building (SNR), 9401 Farwest Dr SW, Lakewood, WA 98498, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:50Z",
+    "latitude": 47.1729273,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5714012,
+    "place_id": "ChIJBw9AEUwHkVQRuNi82D9H8rg",
+    "provider": "google_geocoding",
+    "query": "9401 Farwest Dr SW Lakewood WA 98498 United States Lakewood 98498",
     "status": "ok"
   },
   "9415 192nd ave e bonney lake wa 98391 bonney lake 98391": {
@@ -8011,6 +8102,32 @@
     "query": "2800 Milton Way Milton WA 98354 Milton 98354",
     "status": "ok"
   },
+  "FEP2026-00437": {
+    "formatted_address": "2401 Pacific Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2398546,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4352686,
+    "place_id": "ChIJDyr8sntVkFQR_8X3vv_0Dsk",
+    "provider": "google_geocoding",
+    "query": "2401 Pacific Ave Tacoma WA 98402 Tacoma 98402",
+    "status": "ok"
+  },
+  "FEP2026-00437|956174": {
+    "formatted_address": "2401 Pacific Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2398546,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4352686,
+    "place_id": "ChIJDyr8sntVkFQR_8X3vv_0Dsk",
+    "provider": "google_geocoding",
+    "query": "2401 Pacific Ave Tacoma WA 98402 Tacoma 98402",
+    "status": "ok"
+  },
   "FEP2026-00442": {
     "formatted_address": "3701 Steilacoom Blvd SW, Lakewood, WA 98499, USA",
     "geocode_precision": "address_level_geometric_center",
@@ -8061,6 +8178,58 @@
     "place_id": "ChIJS6W4zTmykVQR4tf5WZjwoq4",
     "provider": "google_geocoding",
     "query": "9023 Key Peninsula Hwy NW Lakebay WA 98349 Lakebay 98349",
+    "status": "ok"
+  },
+  "FEP2026-00454": {
+    "formatted_address": "Cherry Parkes (CP), 1924 Pacific Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2442009,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4367802,
+    "place_id": "ChIJ1RzhMXdVkFQRiYwhpINprqk",
+    "provider": "google_geocoding",
+    "query": "1924 Pacific Ave Tacoma WA 98402 Tacoma 98402",
+    "status": "ok"
+  },
+  "FEP2026-00454|962095": {
+    "formatted_address": "Cherry Parkes (CP), 1924 Pacific Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2442009,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4367802,
+    "place_id": "ChIJ1RzhMXdVkFQRiYwhpINprqk",
+    "provider": "google_geocoding",
+    "query": "1924 Pacific Ave Tacoma WA 98402 Tacoma 98402",
+    "status": "ok"
+  },
+  "FEP2026-00456": {
+    "formatted_address": "4747 Point Fosdick Dr, Gig Harbor, WA 98335, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:50Z",
+    "latitude": 47.3009918,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5753875,
+    "place_id": "ChIJ1fxrsDRTkFQRLPVp6qbRD3A",
+    "provider": "google_geocoding",
+    "query": "4747 Point Fosdick Dr Gig Harbor WA 98335 Gig Harbor 98335",
+    "status": "ok"
+  },
+  "FEP2026-00456|962097": {
+    "formatted_address": "4747 Point Fosdick Dr, Gig Harbor, WA 98335, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:50Z",
+    "latitude": 47.3009918,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5753875,
+    "place_id": "ChIJ1fxrsDRTkFQRLPVp6qbRD3A",
+    "provider": "google_geocoding",
+    "query": "4747 Point Fosdick Dr Gig Harbor WA 98335 Gig Harbor 98335",
     "status": "ok"
   },
   "PR0000002": {
@@ -8357,6 +8526,32 @@
     "place_id": "ChIJxcsfm_v7kFQR7lrlEZ4vW50",
     "provider": "google_geocoding",
     "query": "1618 E Main Ave Puyallup WA 98372 United States Puyallup 98372",
+    "status": "ok"
+  },
+  "PR0000746": {
+    "formatted_address": "17008 Forest Canyon Rd E #3, Bonney Lake, WA 98391, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2287429,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2023309,
+    "place_id": "EjcxNzAwOCBGb3Jlc3QgQ2FueW9uIFJkIEUgIzMsIEJvbm5leSBMYWtlLCBXQSA5ODM5MSwgVVNBIh0aGwoWChQKEgkHjL4G8PmQVBFtdLYhN7-xRBIBMw",
+    "provider": "google_geocoding",
+    "query": "17008 Forest Canyon RD E #3 Lake Tapps WA 98391 United States Lake Tapps 98391",
+    "status": "ok"
+  },
+  "PR0000746|827614": {
+    "formatted_address": "17008 Forest Canyon Rd E #3, Bonney Lake, WA 98391, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.2287429,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2023309,
+    "place_id": "EjcxNzAwOCBGb3Jlc3QgQ2FueW9uIFJkIEUgIzMsIEJvbm5leSBMYWtlLCBXQSA5ODM5MSwgVVNBIh0aGwoWChQKEgkHjL4G8PmQVBFtdLYhN7-xRBIBMw",
+    "provider": "google_geocoding",
+    "query": "17008 Forest Canyon RD E #3 Lake Tapps WA 98391 United States Lake Tapps 98391",
     "status": "ok"
   },
   "PR0000793": {
@@ -11241,6 +11436,32 @@
     "query": "3878 Center St Tacoma WA 98409 United States Tacoma 98409",
     "status": "ok"
   },
+  "PR0034936": {
+    "formatted_address": "15807 Pacific Ave S, Tacoma, WA 98444, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.11278679999999,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4343235,
+    "place_id": "ChIJceMM1LoDkVQRHFZI_A8hjPA",
+    "provider": "google_geocoding",
+    "query": "15807 Pacific AVE S Tacoma WA 98444 United States Tacoma 98444",
+    "status": "ok"
+  },
+  "PR0034936|745376": {
+    "formatted_address": "15807 Pacific Ave S, Tacoma, WA 98444, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:49Z",
+    "latitude": 47.11278679999999,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4343235,
+    "place_id": "ChIJceMM1LoDkVQRHFZI_A8hjPA",
+    "provider": "google_geocoding",
+    "query": "15807 Pacific AVE S Tacoma WA 98444 United States Tacoma 98444",
+    "status": "ok"
+  },
   "PR0034947": {
     "formatted_address": "900 Meridian Ave E #50, Milton, WA 98354, USA",
     "geocode_precision": "rooftop",
@@ -12895,6 +13116,32 @@
     "query": "401 Garfield ST S Parkland WA 98444 United States Parkland 98444",
     "status": "ok"
   },
+  "PR0037257": {
+    "formatted_address": "Sunrise Building (SNR), 9401 Farwest Dr SW, Lakewood, WA 98498, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:50Z",
+    "latitude": 47.1729273,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5714012,
+    "place_id": "ChIJBw9AEUwHkVQRuNi82D9H8rg",
+    "provider": "google_geocoding",
+    "query": "9401 Farwest Dr SW Lakewood WA 98498 United States Lakewood 98498",
+    "status": "ok"
+  },
+  "PR0037257|730855": {
+    "formatted_address": "Sunrise Building (SNR), 9401 Farwest Dr SW, Lakewood, WA 98498, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:50Z",
+    "latitude": 47.1729273,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5714012,
+    "place_id": "ChIJBw9AEUwHkVQRuNi82D9H8rg",
+    "provider": "google_geocoding",
+    "query": "9401 Farwest Dr SW Lakewood WA 98498 United States Lakewood 98498",
+    "status": "ok"
+  },
   "PR0037334": {
     "formatted_address": "306 134th St S, Tacoma, WA 98444, USA",
     "geocoded_at_utc": "2026-05-22T23:54:00Z",
@@ -13481,6 +13728,32 @@
     "place_id": "ChIJk3LGo3BVkFQRq4vsl7AoT1M",
     "provider": "google_geocoding",
     "query": "2115 S C ST Tacoma WA 98402 United States Tacoma 98402",
+    "status": "ok"
+  },
+  "PR0038166": {
+    "formatted_address": "1321 M.L.K. Jr Way, Tacoma, WA 98405, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:51Z",
+    "latitude": 47.24932339999999,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4507658,
+    "place_id": "ChIJWQ9JNw1VkFQRKXEu6TEpISg",
+    "provider": "google_geocoding",
+    "query": "1321 Martin Luther King Jr WAY Tacoma WA 98405 United States Tacoma 98405",
+    "status": "ok"
+  },
+  "PR0038166|966854": {
+    "formatted_address": "1321 M.L.K. Jr Way, Tacoma, WA 98405, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-11-30T14:27:51Z",
+    "latitude": 47.24932339999999,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4507658,
+    "place_id": "ChIJWQ9JNw1VkFQRKXEu6TEpISg",
+    "provider": "google_geocoding",
+    "query": "1321 Martin Luther King Jr WAY Tacoma WA 98405 United States Tacoma 98405",
     "status": "ok"
   },
   "PR0038171": {
