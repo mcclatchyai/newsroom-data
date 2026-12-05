@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "project": "Fort Worth code violation records by neighborhood",
+  "environment": "testing",
+  "data_version": "neighborhoods-20261123-20261204-records-a57f0665db7e65e084ed",
+  "generated_at": "2026-12-04T22:13:03.857Z",
+  "reporting_dates": [
+    "2026-11-23",
+    "2026-12-04"
+  ],
+  "property_baseline": "2026-12-03",
+  "entrypoints": {
+    "preview": "preview.html",
+    "map": "map.html",
+    "embed": "embed.html",
+    "data": "map-data.json",
+    "csv": "neighborhood-data.csv",
+    "categories": "category-data.csv"
+  },
+  "files": {
+    "preview.html": {
+      "bytes": 3318,
+      "sha256": "9eda02f4352b034349bac96242275a506668c98070886f14b1c54ec4e0c26b61"
+    },
+    "index.html": {
+      "bytes": 3318,
+      "sha256": "9eda02f4352b034349bac96242275a506668c98070886f14b1c54ec4e0c26b61"
+    },
+    "map.html": {
+      "bytes": 56140,
+      "sha256": "8bf0f1361d6433385a0d25ff0128430963921e2ced271444646e804ddede6513"
+    },
+    "embed.html": {
+      "bytes": 55490,
+      "sha256": "928c084601ca7ec4c7d5e33e53c4ffa3b3aa7c4d481b14d650d9ea4fee4d0e50"
+    },
+    "map-data.json": {
+      "bytes": 2874311,
+      "sha256": "88dc136ccf1eaeb8eb5d744d4adef250927344a9676701b33d683b77be5f480b"
+    },
+    "neighborhood-data.csv": {
+      "bytes": 31132,
+      "sha256": "fdfa7afdda203f7e54f242ef25452532187dc4b61ee6b939f9f1ff76128bfbb2"
+    },
+    "category-data.csv": {
+      "bytes": 379899,
+      "sha256": "b460863752155bb1d41f7268b26fcafc0cc2fbe587a305b7ca65090b1bfcd101"
+    }
+  },
+  "parcel_policy": "documented-complexes-and-shared-home-lots-40pct-each-neighborhood/v8",
+  "complete_ranking": true,
+  "available_rates": 315
+}
