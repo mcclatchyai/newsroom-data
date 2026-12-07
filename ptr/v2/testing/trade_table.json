@@ -2,41 +2,38 @@
   "public_metadata": {
     "bundle": "ptr_public_v2",
     "cache_ttl_seconds": 900,
-    "data_version": "20261201T143644Z",
+    "data_version": "20261207T202349Z",
     "environment": "testing",
-    "generated_at": "2026-12-01T14:38:14Z",
+    "generated_at": "2026-12-07T20:25:11Z",
     "project": "ptr",
     "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade_table.json",
     "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
     "schema_version": 1,
-    "stale_after": "2026-12-01T14:53:14Z"
+    "stale_after": "2026-12-07T20:40:11Z"
   },
   "rows": [
     {
-      "district": "WA01",
-      "filed_after_days": 23.0,
-      "filing_id": "20036857",
-      "flags": [
-        "Congress.gov bills",
-        "Congress.gov hearings"
-      ],
-      "issuer": "Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1",
+      "district": "TX37",
+      "filed_after_days": 18.0,
+      "filing_id": "20037960",
+      "flags": [],
+      "issuer": "Procter & Gamble Company",
       "market_status": "unavailable",
-      "owner": "JT",
-      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
-      "politician": "Hon. Suzan K. DelBene",
+      "owner": "Self",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+      "politician": "Hon. Lloyd Doggett",
       "price": null,
       "price_date": null,
       "publication_ready": false,
-      "published_date": "11/27/2026",
+      "published_date": "12/04/2026",
       "raw_action": "Purchase",
       "return_trade_to_filing": null,
       "return_trade_to_latest": null,
-      "size": "$15,001 - $50,000",
-      "state": "WA",
-      "ticker": "GS",
-      "traded_date": "11/04/2026",
-      "transaction_id": "d11c0537f5082130",
+      "size": "$1,001 - $15,000",
+      "state": "TX",
+      "ticker": "PG",
+      "traded_date": "11/16/2026",
+      "transaction_id": "c0b224a6bb641a78",
       "type": "buy"
     }
   ]

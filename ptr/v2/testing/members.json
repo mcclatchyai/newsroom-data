@@ -1,26 +1,26 @@
 {
   "members": [
     {
-      "display_name": "Hon. Suzan K. DelBene",
-      "district": "WA01",
+      "display_name": "Hon. Lloyd Doggett",
+      "district": "TX37",
       "issuers": 1,
-      "member_id": "suzan_k_delbene-wa-wa01",
-      "member_name": "Hon. Suzan K. DelBene",
-      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/suzan_k_delbene-wa-wa01.json",
-      "state": "WA",
+      "member_id": "lloyd_doggett-tx-tx37",
+      "member_name": "Hon. Lloyd Doggett",
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/lloyd_doggett-tx-tx37.json",
+      "state": "TX",
       "trades": 1
     }
   ],
   "public_metadata": {
     "bundle": "ptr_public_v2",
     "cache_ttl_seconds": 900,
-    "data_version": "20261201T143644Z",
+    "data_version": "20261207T202349Z",
     "environment": "testing",
-    "generated_at": "2026-12-01T14:38:14Z",
+    "generated_at": "2026-12-07T20:25:11Z",
     "project": "ptr",
     "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/members.json",
     "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
     "schema_version": 1,
-    "stale_after": "2026-12-01T14:53:14Z"
+    "stale_after": "2026-12-07T20:40:11Z"
   }
 }

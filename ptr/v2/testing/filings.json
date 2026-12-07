@@ -5,40 +5,40 @@
         "Purchase": 1
       },
       "action_counts_json": "{\"Purchase\": 1}",
-      "disclosure_lag_days": 23,
-      "district": "WA01",
-      "estimated_max_total": 50000,
-      "estimated_min_total": 15001,
-      "filing_date": "11/27/2026",
-      "filing_id": "20036857",
+      "disclosure_lag_days": 18,
+      "district": "TX37",
+      "estimated_max_total": 15000,
+      "estimated_min_total": 1001,
+      "filing_date": "12/04/2026",
+      "filing_id": "20037960",
       "filing_type": "P",
-      "ingested_at": "2026-12-01T14:35:25Z",
-      "member_name": "Hon. Suzan K. DelBene",
-      "pdf_sha256": "26cb692147f5125cfe8bb02d1471f95918b0dd5dcdd695b783a8be077d6720d7",
-      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
+      "ingested_at": "2026-12-07T20:21:15Z",
+      "member_name": "Hon. Lloyd Doggett",
+      "pdf_sha256": "de709d793b5331e65adcbd969aa31a59f172096a0b6fbc692dd367a5c9edde14",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
       "possible_late": false,
       "schema_version": "1",
       "source": "house_disclosure_pdf",
-      "state": "WA",
+      "state": "TX",
       "tickers": [
-        "GS"
+        "PG"
       ],
-      "tickers_json": "[\"GS\"]",
+      "tickers_json": "[\"PG\"]",
       "transaction_count": 1,
-      "transaction_date_max": "2026-11-04",
-      "transaction_date_min": "2026-11-04"
+      "transaction_date_max": "2026-11-16",
+      "transaction_date_min": "2026-11-16"
     }
   ],
   "public_metadata": {
     "bundle": "ptr_public_v2",
     "cache_ttl_seconds": 900,
-    "data_version": "20261201T143644Z",
+    "data_version": "20261207T202349Z",
     "environment": "testing",
-    "generated_at": "2026-12-01T14:38:14Z",
+    "generated_at": "2026-12-07T20:25:11Z",
     "project": "ptr",
     "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/filings.json",
     "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
     "schema_version": 1,
-    "stale_after": "2026-12-01T14:53:14Z"
+    "stale_after": "2026-12-07T20:40:11Z"
   }
 }

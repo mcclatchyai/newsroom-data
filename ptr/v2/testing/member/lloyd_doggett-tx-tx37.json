@@ -11,16 +11,16 @@
       "Roster metadata is optional and should be verified before publication."
     ],
     "chamber": "House",
-    "display_name": "Hon. Suzan K. DelBene",
-    "district": "WA01",
+    "display_name": "Hon. Lloyd Doggett",
+    "district": "TX37",
     "facebook": "",
-    "member_id": "suzan_k_delbene-wa-wa01",
-    "member_name": "Hon. Suzan K. DelBene",
+    "member_id": "lloyd_doggett-tx-tx37",
+    "member_name": "Hon. Lloyd Doggett",
     "metadata_source": "",
     "monthly_activity": [
       {
         "buy": 1,
-        "estimated_max": 50000.0,
+        "estimated_max": 15000.0,
         "label": "Nov 2026",
         "month": "2026-11",
         "other": 0,
@@ -31,7 +31,7 @@
     "news_context": [],
     "official_url": "",
     "owner_breakdown": {
-      "JT": 1
+      "Self": 1
     },
     "party": "",
     "photo_url": "",
@@ -39,37 +39,37 @@
     "price_movements": [],
     "recent_trades": [
       {
-        "estimated_max": 50000.0,
-        "estimated_min": 15001.0,
-        "filed_after_days": 23.0,
-        "filing_id": "20036857",
-        "issuer": "Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1",
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 18.0,
+        "filing_id": "20037960",
+        "issuer": "Procter & Gamble Company",
         "latest_close": null,
         "latest_price_date": null,
         "news_result_count": 0,
-        "owner": "JT",
-        "published_date": "11/27/2026",
+        "owner": "Self",
+        "published_date": "12/04/2026",
         "return_trade_to_filing": null,
         "return_trade_to_latest": null,
-        "size": "$15,001 - $50,000",
-        "ticker": "GS",
+        "size": "$1,001 - $15,000",
+        "ticker": "PG",
         "trade_date_close": null,
         "trade_price_date": null,
-        "traded_date": "11/04/2026",
-        "transaction_id": "d11c0537f5082130",
+        "traded_date": "11/16/2026",
+        "transaction_id": "c0b224a6bb641a78",
         "type": "buy"
       }
     ],
     "related_insights": [],
     "schema_version": 1,
-    "state": "WA",
+    "state": "TX",
     "stats": {
-      "estimated_max_volume": 50000.0,
-      "estimated_min_volume": 15001.0,
+      "estimated_max_volume": 15000.0,
+      "estimated_min_volume": 1001.0,
       "filings": 1,
       "flagged_trades": 0,
       "issuers": 1,
-      "last_traded": "11/04/2026",
+      "last_traded": "11/16/2026",
       "market_context_available": 0,
       "news_context_available": 0,
       "tickers": 1,
@@ -78,23 +78,23 @@
     "top_issuers": [
       {
         "count": 1,
-        "issuer": "Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1"
+        "issuer": "Procter & Gamble Company"
       }
     ],
     "top_tickers": [
       {
         "count": 1,
-        "ticker": "GS"
+        "ticker": "PG"
       }
     ],
     "trade_activity_by_date": [
       {
         "buy": 1,
-        "estimated_max": 50000.0,
-        "estimated_min": 15001.0,
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
         "other": 0,
         "sell": 0,
-        "traded_date": "2026-11-04",
+        "traded_date": "2026-11-16",
         "trades": 1
       }
     ],
@@ -104,13 +104,13 @@
   "public_metadata": {
     "bundle": "ptr_public_v2",
     "cache_ttl_seconds": 900,
-    "data_version": "20261201T143644Z",
+    "data_version": "20261207T202349Z",
     "environment": "testing",
-    "generated_at": "2026-12-01T14:38:14Z",
+    "generated_at": "2026-12-07T20:25:11Z",
     "project": "ptr",
-    "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/suzan_k_delbene-wa-wa01.json",
+    "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/lloyd_doggett-tx-tx37.json",
     "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
     "schema_version": 1,
-    "stale_after": "2026-12-01T14:53:14Z"
+    "stale_after": "2026-12-07T20:40:11Z"
   }
 }

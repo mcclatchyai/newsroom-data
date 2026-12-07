@@ -13,20 +13,20 @@
   "embed_assets": {
     "assets": [
       {
-        "embed_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/d1/1c/d11c0537f5082130/embed.html",
-        "filing_id": "20036857",
+        "embed_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/c0/b2/c0b224a6bb641a78/embed.html",
+        "filing_id": "20037960",
         "kind": "trade_detail",
-        "preview_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/d1/1c/d11c0537f5082130/preview.html",
-        "ticker": "GS",
-        "transaction_id": "d11c0537f5082130"
+        "preview_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/c0/b2/c0b224a6bb641a78/preview.html",
+        "ticker": "PG",
+        "transaction_id": "c0b224a6bb641a78"
       },
       {
-        "embed_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/d1/1c/d11c0537f5082130/embed.html",
-        "filing_id": "20036857",
+        "embed_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/c0/b2/c0b224a6bb641a78/embed.html",
+        "filing_id": "20037960",
         "kind": "trade_card",
-        "preview_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/d1/1c/d11c0537f5082130/preview.html",
-        "ticker": "GS",
-        "transaction_id": "d11c0537f5082130"
+        "preview_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/c0/b2/c0b224a6bb641a78/preview.html",
+        "ticker": "PG",
+        "transaction_id": "c0b224a6bb641a78"
       },
       {
         "embed_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_table/embed.html",
@@ -39,11 +39,11 @@
         "preview_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/leaderboards/preview.html"
       },
       {
-        "embed_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/suzan_k_delbene-wa-wa01/embed.html",
+        "embed_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/lloyd_doggett-tx-tx37/embed.html",
         "kind": "member_profile",
-        "member_id": "suzan_k_delbene-wa-wa01",
-        "member_name": "Hon. Suzan K. DelBene",
-        "preview_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/suzan_k_delbene-wa-wa01/preview.html"
+        "member_id": "lloyd_doggett-tx-tx37",
+        "member_name": "Hon. Lloyd Doggett",
+        "preview_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/lloyd_doggett-tx-tx37/preview.html"
       }
     ],
     "published_count": 5
@@ -63,23 +63,23 @@
     "context_packets.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/context_packets.json",
     "embed/leaderboards/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/leaderboards/embed.html",
     "embed/leaderboards/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/leaderboards/preview.html",
-    "embed/member/suzan_k_delbene-wa-wa01/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/suzan_k_delbene-wa-wa01/embed.html",
-    "embed/member/suzan_k_delbene-wa-wa01/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/suzan_k_delbene-wa-wa01/preview.html",
-    "embed/trade/d1/1c/d11c0537f5082130/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/d1/1c/d11c0537f5082130/embed.html",
-    "embed/trade/d1/1c/d11c0537f5082130/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/d1/1c/d11c0537f5082130/preview.html",
-    "embed/trade_card/d1/1c/d11c0537f5082130/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/d1/1c/d11c0537f5082130/embed.html",
-    "embed/trade_card/d1/1c/d11c0537f5082130/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/d1/1c/d11c0537f5082130/preview.html",
+    "embed/member/lloyd_doggett-tx-tx37/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/lloyd_doggett-tx-tx37/embed.html",
+    "embed/member/lloyd_doggett-tx-tx37/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/member/lloyd_doggett-tx-tx37/preview.html",
+    "embed/trade/c0/b2/c0b224a6bb641a78/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/c0/b2/c0b224a6bb641a78/embed.html",
+    "embed/trade/c0/b2/c0b224a6bb641a78/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade/c0/b2/c0b224a6bb641a78/preview.html",
+    "embed/trade_card/c0/b2/c0b224a6bb641a78/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/c0/b2/c0b224a6bb641a78/embed.html",
+    "embed/trade_card/c0/b2/c0b224a6bb641a78/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_card/c0/b2/c0b224a6bb641a78/preview.html",
     "embed/trade_table/embed.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_table/embed.html",
     "embed/trade_table/preview.html": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/embed/trade_table/preview.html",
-    "filing/20/03/20036857.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/filing/20/03/20036857.json",
+    "filing/20/03/20037960.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/filing/20/03/20037960.json",
     "filings.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/filings.json",
-    "issuer/GS.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/GS.json",
+    "issuer/PG.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/PG.json",
     "issuers.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuers.json",
     "leaderboards.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/leaderboards.json",
-    "member/suzan_k_delbene-wa-wa01.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/suzan_k_delbene-wa-wa01.json",
+    "member/lloyd_doggett-tx-tx37.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/lloyd_doggett-tx-tx37.json",
     "members.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/members.json",
-    "state/WA.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/state/WA.json",
-    "trade/d1/1c/d11c0537f5082130.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade/d1/1c/d11c0537f5082130.json",
+    "state/TX.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/state/TX.json",
+    "trade/c0/b2/c0b224a6bb641a78.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade/c0/b2/c0b224a6bb641a78.json",
     "trade_table.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade_table.json",
     "trades.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trades.json",
     "transactions.json": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/transactions.json"
@@ -88,14 +88,14 @@
   "public_metadata": {
     "bundle": "ptr_public_v2",
     "cache_ttl_seconds": 900,
-    "data_version": "20261201T143644Z",
+    "data_version": "20261207T202349Z",
     "environment": "testing",
-    "generated_at": "2026-12-01T14:38:14Z",
+    "generated_at": "2026-12-07T20:25:11Z",
     "project": "ptr",
     "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/manifest.json",
     "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
     "schema_version": 1,
-    "stale_after": "2026-12-01T14:53:14Z"
+    "stale_after": "2026-12-07T20:40:11Z"
   },
   "publication_guardrails": [
     "PTR values are ranges, not exact amounts.",
