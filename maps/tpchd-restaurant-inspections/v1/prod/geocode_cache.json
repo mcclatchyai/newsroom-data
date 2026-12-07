@@ -251,6 +251,19 @@
     "query": "10404 156th ST E Puyallup WA 98374 United States Puyallup 98374",
     "status": "ok"
   },
+  "10417 gravelly lake dr sw ste b lakewood wa 98499 united states lakewood 98499": {
+    "formatted_address": "10417 Gravelly Lake Dr SW B, Lakewood, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:14Z",
+    "latitude": 47.1623905,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5183899,
+    "place_id": "ChIJAQDwZN8AkVQRxbM5KwCcooA",
+    "provider": "google_geocoding",
+    "query": "10417 Gravelly Lake DR SW STE B Lakewood WA 98499 United States Lakewood 98499",
+    "status": "ok"
+  },
   "10417 s tacoma way lakewood wa 98499 united states lakewood 98499": {
     "formatted_address": "10417 S Tacoma Way, Tacoma, WA 98499, USA",
     "geocode_precision": "rooftop",
@@ -1207,6 +1220,19 @@
     "place_id": "ChIJK5gNRIdVkFQRhe4-EydgwuU",
     "provider": "google_geocoding",
     "query": "1425 E 27TH ST Tacoma WA 98421 Tacoma 98421",
+    "status": "ok"
+  },
+  "14422 pacific ave s tacoma wa 98444 tacoma 98444": {
+    "formatted_address": "14422 Pacific Ave S, Tacoma, WA 98444, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.1253649,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4353772,
+    "place_id": "ChIJSWR2McoDkVQRz8TSLrf4epw",
+    "provider": "google_geocoding",
+    "query": "14422 Pacific Ave S Tacoma WA 98444 Tacoma 98444",
     "status": "ok"
   },
   "14422 pacific ave s tacoma wa 98444 united states tacoma 98444": {
@@ -3259,6 +3285,19 @@
     "query": "3500 S Meridian STE #966 Puyallup WA 98378 United States Puyallup 98378",
     "status": "reviewed"
   },
+  "3500 s meridian ste 700 puyallup wa 98373 united states puyallup 98373": {
+    "formatted_address": "3500 S Meridian Ste 700, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.1570341,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2958892,
+    "place_id": "ChIJTyPMOUX8kFQRhnb7GAn-0ao",
+    "provider": "google_geocoding",
+    "query": "3500 S Meridian STE 700 Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
   "3500 s meridian ste 8002 puyallup wa 98373 united states puyallup 98373": {
     "formatted_address": "3500 S Meridian #8002, Puyallup, WA 98373, USA",
     "geocode_precision": "rooftop",
@@ -4119,6 +4158,19 @@
     "query": "4915 Center ST Tacoma WA 98409 United States Tacoma 98409",
     "status": "ok"
   },
+  "4916 center st ste b tacoma wa 98409 united states tacoma 98409": {
+    "formatted_address": "4916 Center St Ste B, Tacoma, WA 98409, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:14Z",
+    "latitude": 47.2339525,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5036171,
+    "place_id": "ChIJDaoBsMmqkVQRc9Mp7lEvGAI",
+    "provider": "google_geocoding",
+    "query": "4916 Center St STE B Tacoma WA 98409 United States Tacoma 98409",
+    "status": "ok"
+  },
   "4916 center st suite a tacoma wa 98409 tacoma 98409": {
     "formatted_address": "4916 Center St #A, Tacoma, WA 98409, USA",
     "geocoded_at_utc": "2026-05-29T13:58:30Z",
@@ -4220,6 +4272,19 @@
     "place_id": "ChIJH6WqrXxTkFQRZnpWmr1mgwQ",
     "provider": "google_geocoding",
     "query": "5102 N Pearl St Tacoma WA 98407 United States Tacoma 98407",
+    "status": "ok"
+  },
+  "5102 solberg dr sw lakewood wa 98499 lakewood 98499": {
+    "formatted_address": "5102 Solberg Dr SW, Lakewood, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.143337,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5049886,
+    "place_id": "ChIJCZRd6UcBkVQRNqaAqbmfx5s",
+    "provider": "google_geocoding",
+    "query": "5102 Solberg Dr SW Lakewood WA 98499 Lakewood 98499",
     "status": "ok"
   },
   "5105 n pearl st tacoma wa 98407 united states tacoma 98407": {
@@ -4355,6 +4420,19 @@
       "street_address"
     ],
     "status": "partial_match"
+  },
+  "5302 n 49th st ruston wa 98407 ruston 98407": {
+    "formatted_address": "5302 N 49th St, Ruston, WA 98407, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.294618,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5083446,
+    "place_id": "ChIJrTEPk4JUkFQRTf6YkuKeyes",
+    "provider": "google_geocoding",
+    "query": "5302 N 49th St Ruston WA 98407 Ruston 98407",
+    "status": "ok"
   },
   "5306 pacific hwy e fife wa 98424 fife 98424": {
     "formatted_address": "5306 Pacific Hwy E, Fife, WA 98424, USA",
@@ -4602,6 +4680,19 @@
     "query": "5977 6th AVE Tacoma WA 98406 United States Tacoma 98406",
     "status": "ok"
   },
+  "6002 100th st sw lakewood wa 98499 lakewood 98499": {
+    "formatted_address": "6002 100th St SW, Tacoma, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.1663787,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5184964,
+    "place_id": "ChIJPf0NGt4AkVQRHMsAm09XEJY",
+    "provider": "google_geocoding",
+    "query": "6002 100th St SW Lakewood WA 98499 Lakewood 98499",
+    "status": "ok"
+  },
   "6006 52nd st e puyallup wa 98371 united states puyallup 98371": {
     "formatted_address": "6006 52nd St E, Puyallup, WA 98371, USA",
     "geocoded_at_utc": "2026-05-29T13:58:33Z",
@@ -4650,6 +4741,19 @@
     "place_id": "ChIJtUZdgTL6kFQRRipdZqLboWw",
     "provider": "google_geocoding",
     "query": "6023 Parker RD E Sumner WA 98390 United States Sumner 98390",
+    "status": "ok"
+  },
+  "611 n pine st tacoma wa 98406 tacoma 98406": {
+    "formatted_address": "611 N Pine St, Tacoma, WA 98406, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.2559608,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4732904,
+    "place_id": "ChIJnc5wbhlVkFQRH63qVaJhyzs",
+    "provider": "google_geocoding",
+    "query": "611 N Pine St Tacoma WA 98406 Tacoma 98406",
     "status": "ok"
   },
   "611 s meridian puyallup wa 98371 united states puyallup 98371": {
@@ -5666,6 +5770,19 @@
     "place_id": "ChIJ3WVHgTL-kFQRDplhtIm-Q6U",
     "provider": "google_geocoding",
     "query": "918 72nd St E Tacoma WA 98404 United States Tacoma 98404",
+    "status": "ok"
+  },
+  "919 s fawcett ave tacoma wa 98402 united states tacoma 98402": {
+    "formatted_address": "919 Fawcett Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "address_level_geometric_center",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.2541616,
+    "location_type": "GEOMETRIC_CENTER",
+    "longitude": -122.4428962,
+    "place_id": "ChIJRe1uYQpVkFQRTnSehalnf6U",
+    "provider": "google_geocoding",
+    "query": "919 S Fawcett Ave Tacoma WA 98402 United States Tacoma 98402",
     "status": "ok"
   },
   "9202 washington blvd sw lakewood wa 98498 united states lakewood 98498": {
@@ -7842,6 +7959,32 @@
     ],
     "status": "low_precision_approximate"
   },
+  "FEP2026-00400": {
+    "formatted_address": "5302 N 49th St, Ruston, WA 98407, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.294618,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5083446,
+    "place_id": "ChIJrTEPk4JUkFQRTf6YkuKeyes",
+    "provider": "google_geocoding",
+    "query": "5302 N 49th St Ruston WA 98407 Ruston 98407",
+    "status": "ok"
+  },
+  "FEP2026-00400|957415": {
+    "formatted_address": "5302 N 49th St, Ruston, WA 98407, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.294618,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5083446,
+    "place_id": "ChIJrTEPk4JUkFQRTf6YkuKeyes",
+    "provider": "google_geocoding",
+    "query": "5302 N 49th St Ruston WA 98407 Ruston 98407",
+    "status": "ok"
+  },
   "FEP2026-00402": {
     "formatted_address": "5614 176th St E, Puyallup, WA 98375, USA",
     "geocode_precision": "rooftop",
@@ -8128,6 +8271,32 @@
     "query": "2401 Pacific Ave Tacoma WA 98402 Tacoma 98402",
     "status": "ok"
   },
+  "FEP2026-00441": {
+    "formatted_address": "14422 Pacific Ave S, Tacoma, WA 98444, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.1253649,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4353772,
+    "place_id": "ChIJSWR2McoDkVQRz8TSLrf4epw",
+    "provider": "google_geocoding",
+    "query": "14422 Pacific Ave S Tacoma WA 98444 Tacoma 98444",
+    "status": "ok"
+  },
+  "FEP2026-00441|956177": {
+    "formatted_address": "14422 Pacific Ave S, Tacoma, WA 98444, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.1253649,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4353772,
+    "place_id": "ChIJSWR2McoDkVQRz8TSLrf4epw",
+    "provider": "google_geocoding",
+    "query": "14422 Pacific Ave S Tacoma WA 98444 Tacoma 98444",
+    "status": "ok"
+  },
   "FEP2026-00442": {
     "formatted_address": "3701 Steilacoom Blvd SW, Lakewood, WA 98499, USA",
     "geocode_precision": "address_level_geometric_center",
@@ -8232,6 +8401,84 @@
     "query": "4747 Point Fosdick Dr Gig Harbor WA 98335 Gig Harbor 98335",
     "status": "ok"
   },
+  "FEP2026-00465": {
+    "formatted_address": "611 N Pine St, Tacoma, WA 98406, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.2559608,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4732904,
+    "place_id": "ChIJnc5wbhlVkFQRH63qVaJhyzs",
+    "provider": "google_geocoding",
+    "query": "611 N Pine St Tacoma WA 98406 Tacoma 98406",
+    "status": "ok"
+  },
+  "FEP2026-00465|964858": {
+    "formatted_address": "611 N Pine St, Tacoma, WA 98406, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.2559608,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4732904,
+    "place_id": "ChIJnc5wbhlVkFQRH63qVaJhyzs",
+    "provider": "google_geocoding",
+    "query": "611 N Pine St Tacoma WA 98406 Tacoma 98406",
+    "status": "ok"
+  },
+  "FEP2026-00469": {
+    "formatted_address": "6002 100th St SW, Tacoma, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.1663787,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5184964,
+    "place_id": "ChIJPf0NGt4AkVQRHMsAm09XEJY",
+    "provider": "google_geocoding",
+    "query": "6002 100th St SW Lakewood WA 98499 Lakewood 98499",
+    "status": "ok"
+  },
+  "FEP2026-00469|971894": {
+    "formatted_address": "6002 100th St SW, Tacoma, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.1663787,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5184964,
+    "place_id": "ChIJPf0NGt4AkVQRHMsAm09XEJY",
+    "provider": "google_geocoding",
+    "query": "6002 100th St SW Lakewood WA 98499 Lakewood 98499",
+    "status": "ok"
+  },
+  "FEP2026-00470": {
+    "formatted_address": "5102 Solberg Dr SW, Lakewood, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.143337,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5049886,
+    "place_id": "ChIJCZRd6UcBkVQRNqaAqbmfx5s",
+    "provider": "google_geocoding",
+    "query": "5102 Solberg Dr SW Lakewood WA 98499 Lakewood 98499",
+    "status": "ok"
+  },
+  "FEP2026-00470|971895": {
+    "formatted_address": "5102 Solberg Dr SW, Lakewood, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.143337,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5049886,
+    "place_id": "ChIJCZRd6UcBkVQRNqaAqbmfx5s",
+    "provider": "google_geocoding",
+    "query": "5102 Solberg Dr SW Lakewood WA 98499 Lakewood 98499",
+    "status": "ok"
+  },
   "PR0000002": {
     "formatted_address": "5102 N Pearl St, Tacoma, WA 98407, USA",
     "geocoded_at_utc": "2026-05-21T20:41:30Z",
@@ -8304,6 +8551,32 @@
     "place_id": "ChIJkePm0ysAkVQRJ4lqNTcPJ7U",
     "provider": "google_geocoding",
     "query": "7215 S Park Ave Tacoma WA 98408 United States Tacoma 98408",
+    "status": "ok"
+  },
+  "PR0000256": {
+    "formatted_address": "919 Fawcett Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "address_level_geometric_center",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.2541616,
+    "location_type": "GEOMETRIC_CENTER",
+    "longitude": -122.4428962,
+    "place_id": "ChIJRe1uYQpVkFQRTnSehalnf6U",
+    "provider": "google_geocoding",
+    "query": "919 S Fawcett Ave Tacoma WA 98402 United States Tacoma 98402",
+    "status": "ok"
+  },
+  "PR0000256|829496": {
+    "formatted_address": "919 Fawcett Ave, Tacoma, WA 98402, USA",
+    "geocode_precision": "address_level_geometric_center",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:13Z",
+    "latitude": 47.2541616,
+    "location_type": "GEOMETRIC_CENTER",
+    "longitude": -122.4428962,
+    "place_id": "ChIJRe1uYQpVkFQRTnSehalnf6U",
+    "provider": "google_geocoding",
+    "query": "919 S Fawcett Ave Tacoma WA 98402 United States Tacoma 98402",
     "status": "ok"
   },
   "PR0000263": {
@@ -11942,6 +12215,32 @@
     "query": "1502 S Meridian Puyallup WA 98371 United States Puyallup 98371",
     "status": "ok"
   },
+  "PR0035628": {
+    "formatted_address": "3500 S Meridian Ste 700, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.1570341,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2958892,
+    "place_id": "ChIJTyPMOUX8kFQRhnb7GAn-0ao",
+    "provider": "google_geocoding",
+    "query": "3500 S Meridian STE 700 Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
+  "PR0035628|835015": {
+    "formatted_address": "3500 S Meridian Ste 700, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:12Z",
+    "latitude": 47.1570341,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2958892,
+    "place_id": "ChIJTyPMOUX8kFQRhnb7GAn-0ao",
+    "provider": "google_geocoding",
+    "query": "3500 S Meridian STE 700 Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
   "PR0035650": {
     "formatted_address": "5005 Main St #105, Tacoma, WA 98407, USA",
     "geocode_precision": "rooftop",
@@ -12418,6 +12717,32 @@
     "place_id": "ChIJ0wpxiJ5UkFQRCtUjsExweR4",
     "provider": "google_geocoding",
     "query": "4502 N Pearl ST Tacoma WA 98407 United States Tacoma 98407",
+    "status": "ok"
+  },
+  "PR0036126": {
+    "formatted_address": "4916 Center St Ste B, Tacoma, WA 98409, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:14Z",
+    "latitude": 47.2339525,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5036171,
+    "place_id": "ChIJDaoBsMmqkVQRc9Mp7lEvGAI",
+    "provider": "google_geocoding",
+    "query": "4916 Center St STE B Tacoma WA 98409 United States Tacoma 98409",
+    "status": "ok"
+  },
+  "PR0036126|785738": {
+    "formatted_address": "4916 Center St Ste B, Tacoma, WA 98409, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:14Z",
+    "latitude": 47.2339525,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5036171,
+    "place_id": "ChIJDaoBsMmqkVQRc9Mp7lEvGAI",
+    "provider": "google_geocoding",
+    "query": "4916 Center St STE B Tacoma WA 98409 United States Tacoma 98409",
     "status": "ok"
   },
   "PR0036151": {
@@ -15416,6 +15741,32 @@
     "place_id": "ChIJe5VL39BSkFQRh3g2mbAfZyA",
     "provider": "google_geocoding",
     "query": "6820 Kimball Dr A-1 Gig Harbor WA 98335 United States Gig Harbor 98335",
+    "status": "ok"
+  },
+  "PR0039456": {
+    "formatted_address": "10417 Gravelly Lake Dr SW B, Lakewood, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:14Z",
+    "latitude": 47.1623905,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5183899,
+    "place_id": "ChIJAQDwZN8AkVQRxbM5KwCcooA",
+    "provider": "google_geocoding",
+    "query": "10417 Gravelly Lake DR SW STE B Lakewood WA 98499 United States Lakewood 98499",
+    "status": "ok"
+  },
+  "PR0039456|750895": {
+    "formatted_address": "10417 Gravelly Lake Dr SW B, Lakewood, WA 98499, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-07T14:29:14Z",
+    "latitude": 47.1623905,
+    "location_type": "ROOFTOP",
+    "longitude": -122.5183899,
+    "place_id": "ChIJAQDwZN8AkVQRxbM5KwCcooA",
+    "provider": "google_geocoding",
+    "query": "10417 Gravelly Lake DR SW STE B Lakewood WA 98499 United States Lakewood 98499",
     "status": "ok"
   },
   "PR0039491": {
