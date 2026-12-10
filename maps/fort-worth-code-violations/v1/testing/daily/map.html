@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fort Worth code violation records by neighborhood</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#193440;font:16px/1.45 Arial,sans-serif}label{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#f2f6f8;font-weight:600}select,button{font:inherit;padding:5px 8px}iframe{width:100%;border:0;min-height:900px}[role=status]:not(:empty),#retry{margin:10px 16px}</style></head><body>
+<label>Cases opened within <select id="window" disabled><option value="2">2 days</option><option value="7">7 days</option><option value="15" selected>15 days</option><option value="30">30 days</option></select></label><div id="status" role="status">Loading the latest Fort Worth neighborhood map…</div><button id="retry" type="button" hidden>Retry latest map</button>
+<iframe id="view" title="Fort Worth neighborhood map" hidden></iframe><script id="initial-views" type="application/json">null</script>
+<script>// This script is inlined in the isolated map document. Dated and offline views have no pointer dependency.
+const initialViews = JSON.parse(document.getElementById('initial-views').textContent);
+const select = document.getElementById('window');
+const frame = document.getElementById('view');
+const status = document.getElementById('status');
+const retry = document.getElementById('retry');
+const days = ['2','7','15','30'];
+let views = initialViews;
+let observer;
+let refreshCurrent;
+select.addEventListener('change', () => {
+    if (refreshCurrent) return refreshCurrent();
+    else frame.src = views[select.value];
+});
+frame.addEventListener('load', () => {
+    observer?.disconnect();
+    const body = frame.contentDocument?.body;
+    if (!body) return;
+    const resize = () => { frame.style.height = Math.ceil(body.getBoundingClientRect().height + 24) + 'px'; };
+    observer = new ResizeObserver(resize);
+    observer.observe(body);
+    resize();
+});
+if (!initialViews) {
+    const editions = new URL('../editions/', location.href);
+    const cacheKey = 'fort-worth-city-windows/v1:' + editions.href;
+    const sha = /^[a-f0-9]{64}$/;
+    const validatePointer = pointer => {
+        if (!pointer || !/^\d{4}-\d{2}-\d{2}$/.test(pointer.date) || pointer.defaultDays !== 15 ||
+            !sha.test(pointer.mapSha256) || !sha.test(pointer.windowsSha256)) throw Error('Unexpected release pointer');
+        const map = new URL(pointer.datedMap);
+        const testing = new URL('../',editions);
+        const match = /^(editions|current)\/city-windows-(\d{4}-\d{2}-\d{2})-([a-f0-9]{20})\/map\.html$/.exec(
+            map.pathname.slice(testing.pathname.length));
+        if (map.origin !== editions.origin || !map.pathname.startsWith(testing.pathname) ||
+            !match || match[2] !== pointer.date || map.search || map.hash ||
+            pointer.datedPreview !== new URL('preview.html',map).href) throw Error('Unexpected dated edition');
+        return map;
+    };
+    function checkedViews(config, pointer, datedMap) {
+        if (!config || config.date !== pointer.date || config.defaultDays !== 15 ||
+            !config.views || Object.keys(config.views).length !== days.length) throw Error('Unexpected windows');
+        const result = {};
+        for (const day of days) {
+            const ref = config.views[day];
+            if (typeof ref !== 'string' ||
+                !/^\.\.\/neighborhoods-\d{8}-\d{8}-records-[a-f0-9]{20}\/map\.html$/.test(ref))
+                throw Error('Unexpected window target');
+            result[day] = new URL(ref,datedMap).href;
+        }
+        return result;
+    }
+    function remember(release) {
+        try { sessionStorage.setItem(cacheKey,JSON.stringify(release)); } catch {}
+    }
+    async function checkedRelease(pointer, configBytes) {
+        const datedMap = validatePointer(pointer);
+        const hash = await crypto.subtle.digest('SHA-256',configBytes);
+        const hex = Array.from(new Uint8Array(hash),byte => byte.toString(16).padStart(2,'0')).join('');
+        if (hex !== pointer.windowsSha256) throw Error('Different immutable windows');
+        return checkedViews(JSON.parse(new TextDecoder().decode(configBytes)),pointer,datedMap);
+    }
+    function show(urls) {
+        views = urls;
+        select.disabled = false;
+        frame.hidden = false;
+        if (frame.src !== urls[select.value]) frame.src = urls[select.value];
+    }
+    async function get(url, cache, signal) {
+        const response = await fetch(url,{cache,credentials:'omit',redirect:'error',signal});
+        if (!response.ok) throw Error('Map release unavailable');
+        return response;
+    }
+    let previous = null;
+    let previousViews = null;
+    let pending = false;
+    async function refresh() {
+        if (pending) return;
+        pending = true;
+        retry.hidden = true;
+        status.textContent = 'Loading the latest Fort Worth neighborhood map…';
+        const controller = new AbortController();
+        const timeout = setTimeout(()=>controller.abort(),15000);
+        try {
+            const response = await get('./latest.json','no-store',controller.signal);
+            const pointer = await response.json();
+            const datedMap = validatePointer(pointer);
+            if (previous && (pointer.date < previous.pointer.date || (pointer.date === previous.pointer.date &&
+                (pointer.datedMap !== previous.pointer.datedMap || pointer.windowsSha256 !== previous.pointer.windowsSha256))))
+                throw Error('Release would move backward');
+            const content = await get(new URL('windows.json',datedMap),'default',controller.signal);
+            const bytes = await content.arrayBuffer();
+            const urls = await checkedRelease(pointer,bytes);
+            previous = {pointer,configText:new TextDecoder().decode(bytes)};
+            previousViews = urls;
+            remember(previous);
+            show(urls);
+            status.textContent = '';
+        } catch {
+            // A weekday snapshot can expire. Only offer a cached fallback if its files still exist.
+            let fallback = previousViews;
+            if (fallback && previous.pointer.datedMap.startsWith(new URL('../current/',editions).href)) {
+                try {
+                    const saved = await get(new URL('windows.json',previous.pointer.datedMap),'no-store',controller.signal);
+                    fallback = await checkedRelease(previous.pointer,await saved.arrayBuffer());
+                } catch { fallback = null; }
+            }
+            if (fallback) show(fallback);
+            else { select.disabled = true; frame.hidden = true; }
+            status.textContent = fallback ? 'The latest update is unavailable. Showing the verified '+previous.pointer.date+' edition.' :
+                'The daily map could not load.';
+            retry.hidden = false;
+        } finally { clearTimeout(timeout); pending = false; }
+    }
+    refreshCurrent = refresh;
+    retry.addEventListener('click',refresh);
+    (async () => {
+        try {
+            const cached = JSON.parse(sessionStorage.getItem(cacheKey));
+            if (cached) {
+                const urls = await checkedRelease(cached.pointer,new TextEncoder().encode(cached.configText));
+                previous = cached;
+                previousViews = urls;
+            }
+        } catch {}
+        await refresh();
+    })();
+}
+</script></body></html>

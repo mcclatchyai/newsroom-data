@@ -1,0 +1,317 @@
+area_id,neighborhood,violation_records,properties,records_per_1000,property_count_status
+44114,Alamo Heights,1,1017,0.983,available
+44256,Alexandra Meadows,0,737,0.0,available
+46559,Arcadia Park Estates,0,214,0.0,available
+44119,Arlington Heights,4,2319,1.725,available
+44127,Bal Harbour Townhome,0,25,0.0,available
+44259,Basswood Village,0,284,0.0,available
+44328,Bear Creek Vista,1,272,3.676,available
+44213,Beechwood Creeks,0,556,0.0,available
+44107,Bellaire Park North,0,312,0.0,available
+55374,Bellaire Ridge,0,76,0.0,available
+55375,Bellaire Village,0,55,0.0,available
+51773,Belmont,3,505,5.941,available
+44118,Bentley Village-Waterchase,1,315,3.175,available
+44049,Berkeley Place,2,552,3.623,available
+60574,Berkshire,0,307,0.0,available
+44318,Big Bear Creek Meadows,0,249,0.0,available
+44301,Bluebonnet Hills,2,390,5.128,available
+44214,Bomber Heights,13,1603,8.11,available
+44336,Bonds Ranch,0,234,0.0,available
+44051,Bonnie Brae,4,1013,3.949,available
+56173,Boswell Ranch Estates,0,276,0.0,available
+44249,Bowman Estates,0,127,0.0,available
+44112,Brentmoor,2,256,7.812,available
+44052,Brentwood-Oak Hills,0,488,0.0,available
+44952,Bricktown,0,202,0.0,available
+70227,Bridgeview,1,617,1.621,available
+44245,Briercliff Estates,0,62,0.0,available
+44077,Burton Hill Trinity Trails,0,440,0.0,available
+44201,Caballito Del Mar,0,184,0.0,available
+44164,Candle Ridge West,0,375,0.0,available
+44092,Candleridge,0,1304,0.0,available
+59774,Carriage Hills,0,219,0.0,available
+44333,Carrington Court,0,167,0.0,available
+69802,Carter Park,12,1745,6.877,available
+44048,Carter Riverside,7,1559,4.49,available
+44232,Carver Heights East,0,943,0.0,available
+44291,Casa Blanca,0,31,0.0,available
+44143,Central Meadowbrook,15,1819,8.246,available
+44147,Chapel Creek,3,835,3.593,available
+44303,Charleston,0,25,0.0,available
+69973,Chimney Wood,0,60,0.0,available
+44314,Chisholm Ridge,0,1213,0.0,available
+68999,Chisholm Trail Ranch,2,1197,1.671,available
+68598,Club Villas Estates,0,56,0.0,available
+44233,Colonial Hills,0,280,0.0,available
+44123,Como,19,2803,6.778,available
+69958,Copper Creek,0,365,0.0,available
+44197,Coventry,1,235,4.255,available
+44178,Coventry Hills,1,503,1.988,available
+44225,Crawford Farms,1,1088,0.919,available
+44286,Creekwood,0,366,0.0,available
+44053,Crestline Area,2,685,2.92,available
+44095,Crestwood,2,504,3.968,available
+44122,Diamond Hill-Jarvis,20,4897,4.084,available
+44257,Dorado Ranch,1,640,1.562,available
+69803,Draughon Heights,0,4,0.0,available
+63782,Eagle Mountain II,0,67,0.0,available
+69401,Eagle Mountain LA Frontera,0,94,0.0,available
+63781,Eagle Ranch,7,800,8.75,available
+44192,East Lake Worth,3,98,30.612,available
+69809,Eastern Hills,4,610,6.557,available
+44278,Eastgate Neighbors,3,691,4.342,available
+44153,Eastland,13,750,17.333,available
+44140,Echo Heights,4,687,5.822,available
+54974,Ederville Park Townhomes,0,67,0.0,available
+44210,Fairhaven,13,305,42.623,available
+44055,Fairmount,2,1593,1.255,available
+44129,Fairway Bend,0,824,0.0,available
+63375,Fairways of Champion Circle,0,400,0.0,available
+44155,Far East Fort Worth,1,188,5.319,available
+44131,Far Greater Northside Historical,15,5703,2.63,available
+70226,Fort Worth Addison HOa,0,38,0.0,available
+44269,Fort Worth Stone Creek Ranch,0,278,0.0,available
+44109,Fossil Creek Estates,0,111,0.0,available
+44321,Fossil Park,0,107,0.0,available
+44088,Foster Park,0,785,0.0,available
+44212,Fox Run,3,524,5.725,available
+44148,Frisco Heights,0,217,0.0,available
+50974,FW River Heights,0,72,0.0,available
+58974,FW Rivercrest Bluffs,0,46,0.0,available
+44335,FW Skyline Ranch,0,403,0.0,available
+44194,FW Vista West,0,666,0.0,available
+44198,Garden of Eden,0,96,0.0,available
+44293,Glen Eden,2,157,12.739,available
+62575,Glen Mills,0,61,0.0,available
+57373,Glen Park,16,2065,7.748,available
+44159,Glencrest Civic League,10,1434,6.974,available
+51373,Gleneagles,0,31,0.0,available
+45753,Glenwood Triangle,0,190,0.0,available
+64583,Glenwyck,0,170,0.0,available
+44125,Greenway,6,240,25.0,available
+44056,Hallmark-Camelot Highland Terrace,8,2194,3.646,available
+44276,Hampton Place,0,57,0.0,available
+44110,Handley,16,3999,4.001,available
+44139,Harbour Point,0,44,0.0,available
+60974,Harbour View Estates,0,162,0.0,available
+44268,Harmon Ranch,0,801,0.0,available
+44215,Harriet Creek Ranch,0,1447,0.0,available
+44146,Hartwood Circle,0,7,0.0,available
+44167,Harvest Ridge,0,719,0.0,available
+67389,Hawthorne Meadows,0,609,0.0,available
+54973,Hawthorne Park,0,45,0.0,available
+44218,Heights of Park Vista,0,118,0.0,available
+44185,Heritage,5,3277,1.526,available
+44239,Heritage Glen,3,490,6.122,available
+44299,Hidden Meadows,1,203,4.926,available
+44320,Highland Hills,11,1017,10.816,available
+44130,Highlands,0,54,0.0,available
+67793,Hills of Lake Country,0,101,0.0,available
+44205,Hillsborough,0,148,0.0,available
+68596,Hillside,20,2410,8.299,available
+44208,Historic Carver Heights,1,344,2.907,available
+44294,Historic Rosedale Park,3,548,5.474,available
+44062,Historic Southside,8,1603,4.991,available
+44295,Historic Stop Six,10,1506,6.64,available
+44311,Hollow Hills,9,380,23.684,available
+44137,Hulen Bend Estates,0,313,0.0,available
+44154,Hulen Heights,0,552,0.0,available
+53773,Hulen Stone Crossing,0,114,0.0,available
+56573,Imperial Terrace,0,1,0.0,available
+44281,Indian Creek,0,1,0.0,available
+44177,Jennings-May St.Louis,2,370,5.405,available
+69804,John T White,10,2034,4.916,available
+46567,Kingsridge Estates,0,248,0.0,available
+69984,Ladera Tavolo Park Condominiums,0,264,0.0,available
+44133,Lake Country,2,1475,1.356,available
+54573,Lake Vista,0,77,0.0,available
+44316,Lakes at Lost Creek,1,346,2.89,available
+44305,Lakes of River Trails East,0,144,0.0,available
+44246,Lakes of River Trails North,1,697,1.435,available
+44304,Lakes of River Trails South,0,409,0.0,available
+44296,Liberty Crossing,0,380,0.0,available
+44282,Lincolnshire,2,637,3.14,available
+44058,Linwood,0,411,0.0,available
+69399,Llano Springs,0,1392,0.0,available
+44211,Lowery Park,0,145,0.0,available
+69801,Madero,0,2090,0.0,available
+44287,Mallard Cove Community,2,225,8.889,available
+44217,Manor Hill at Alliance,1,490,2.041,available
+44216,Marine Creek Community,0,733,0.0,available
+44312,Marine Creek Hills,2,1295,1.544,available
+67789,Marine Creek Hills V,0,140,0.0,available
+44324,Marine Creek Meadows,0,371,0.0,available
+44265,Marine Creek Ranch,2,1727,1.158,available
+44096,Markum Ranch,0,182,0.0,available
+44219,McPherson Ranch,0,815,0.0,available
+44283,Meadowcreek South,0,542,0.0,available
+63778,Meadows at Fossil Creek,0,164,0.0,available
+44097,Meadows West,1,337,2.967,available
+44059,Mistletoe Heights,0,486,0.0,available
+44306,Montgomery Plaza,0,1,0.0,available
+44098,Monticello,3,984,3.049,available
+44275,Montserrat,0,225,0.0,available
+44060,Morningside,10,1293,7.734,available
+44165,Near East Side,0,67,0.0,available
+44115,Neighborhood Assc on South Lake Worth,0,385,0.0,available
+52973,Neighbors of Jinkens Heights/Crestridge,5,875,5.714,available
+66986,Newport Village at Trinity,2,270,7.407,available
+44169,North Beverly Hills,0,244,0.0,available
+44237,North Hi Mount,2,448,4.464,available
+44272,North Lake Worth,0,182,0.0,available
+44064,North Side,19,4210,4.513,available
+67792,Northcrest,0,172,0.0,available
+46570,NTC Arcadia Park,0,321,0.0,available
+53373,Oak Creek Trails,0,164,0.0,available
+44065,Oakhurst,1,707,1.414,available
+44171,Old Weatherford Road,0,2000,0.0,available
+44310,Overton Park,0,798,0.0,available
+44242,Overton South,3,1111,2.7,available
+44099,Overton Woods,0,207,0.0,available
+63776,Panther Heights,2,841,2.378,available
+44100,Park Glen,7,3409,2.053,available
+44279,Park Hill Place,0,19,0.0,available
+44136,Park Palisades,0,144,0.0,available
+44150,Park Place,0,293,0.0,available
+44227,Parker Essex Boaz,1,320,3.125,available
+44552,Parkside,0,523,0.0,available
+45754,Parkview,0,358,0.0,available
+44267,Parkview Hills,0,1067,0.0,available
+44145,Parkwood Hill Estates,0,617,0.0,available
+44184,Paschal,1,468,2.137,available
+68597,Pheasant Crossing,0,100,0.0,available
+67387,Pine Meadows,0,193,0.0,available
+44329,Pine Tree Estates II,0,138,0.0,available
+45353,Pine Tree Estates MHP,0,130,0.0,available
+49773,Plum Valley Place,0,1,0.0,available
+44156,Polytechnic Heights,4,643,6.221,available
+68194,Polytechnic Heights South,29,4316,6.719,available
+44266,Poynter Crossing,0,753,0.0,available
+69959,Presido Village,0,42,0.0,available
+67388,PV,0,296,0.0,available
+44289,Quail Grove,0,271,0.0,available
+44068,Quail Ridge Estates,0,237,0.0,available
+44172,Quail Ridge Estates II,0,88,0.0,available
+69954,Rainbow Ridge,0,317,0.0,available
+44182,Ranchette Estates,0,100,0.0,available
+69962,Randol Mill Valley Estates,1,61,16.393,available
+68196,Randol Mill Villas HOA,0,11,0.0,available
+44290,Reata Meadows,0,184,0.0,available
+44288,Reata Ranch,0,292,0.0,available
+69991,Remington Falls,0,106,0.0,available
+44274,Remington Point,2,902,2.217,available
+44332,Remington Point Villas,0,83,0.0,available
+44317,Ridgeview,0,373,0.0,available
+63779,Ridgeview Estates,0,316,0.0,available
+44240,Ridglea,0,102,0.0,available
+44069,Ridglea Country Club Estates,0,612,0.0,available
+44070,Ridglea Hills,7,1525,4.59,available
+44135,Ridglea Hills Addition,3,355,8.451,available
+44149,Ridglea North,1,1080,0.926,available
+44161,Ridgmar,2,824,2.427,available
+44262,Risinger Deer Creek,0,255,0.0,available
+59374,River Bend Villas,0,1,0.0,available
+44186,River District,0,669,0.0,available
+58973,River Park,0,68,0.0,available
+44247,River Park Place,0,53,0.0,available
+44101,River Trails,4,1502,2.663,available
+44273,Riverbend of Fort Worth,0,216,0.0,available
+44322,Riverhills,0,238,0.0,available
+69974,Riverwalk Residences,1,100,10.0,available
+44106,Riverwood,0,54,0.0,available
+61778,Rosemont,15,3955,3.793,available
+44071,Ryan Place Improvement,2,923,2.167,available
+44072,Ryanwood,6,1642,3.654,available
+44255,Santa Fe Enclave,0,315,0.0,available
+44302,Santa Fe Trails,0,545,0.0,available
+46157,Saratoga,0,880,0.0,available
+44231,Scenic Shores,0,206,0.0,available
+44229,Sendera Ranch,0,2143,0.0,available
+44319,Seventeen Lakes,0,782,0.0,available
+44066,Shaw Clarke,0,353,0.0,available
+44074,Silver Ridge,0,373,0.0,available
+44223,Sixth & Arch Adams,0,17,0.0,available
+52573,SK Willow Ridge Estates,0,78,0.0,available
+44307,SO7 Townhomes,0,73,0.0,available
+44075,South Hemphill Heights,0,424,0.0,available
+44076,South Hills,17,3048,5.577,available
+44331,South Hills South,1,591,1.692,available
+44330,Spring Ranch,1,99,10.101,available
+46565,Steadman Farms,0,390,0.0,available
+44168,Stone Creek,2,341,5.865,available
+44176,Stone Meadow,0,404,0.0,available
+44128,Stoneglen at Fossil Creek,0,174,0.0,available
+44157,Stop 6/Poly Oversight,11,1192,9.228,available
+44200,Stop Six Sunrise Edition,5,865,5.78,available
+44102,Summer Creek,0,322,0.0,available
+44204,Summer Creek Meadows,0,326,0.0,available
+45755,Summer Creek Ranch,2,1603,1.248,available
+44244,Summer Creek South,0,438,0.0,available
+44078,Sunset Heights,1,741,1.35,available
+44206,Sunset Hills,0,256,0.0,available
+49373,Sunset Oak,0,95,0.0,available
+44103,Sunset Terrace,0,84,0.0,available
+44117,Tanglewood,0,738,0.0,available
+44254,Tehama Ridge,3,1173,2.558,available
+44104,Tejas Trail,1,197,5.076,available
+44252,Terrace Landing,0,524,0.0,available
+44248,Texas and Pacific Lofts,0,0,,zero qualifying
+44326,The Bar C Ranch,0,403,0.0,available
+44260,The Bluffs,10,187,53.476,available
+61774,The Clark Road,0,42,0.0,available
+44180,The Crossing of Fossil Creek,0,559,0.0,available
+66987,The Grove at the River District,0,61,0.0,available
+70225,The Highlands at Chapel Creek,0,1004,0.0,available
+44138,The Landing,0,3,0.0,available
+44108,The New Mitchell Boulevard,1,727,1.376,available
+44323,The Parks at Willow Ridge,0,328,0.0,available
+44179,The Parks of Deer Creek,0,882,0.0,available
+44270,The Trails of Fossil Creek,1,344,2.907,available
+44224,The Vineyards at Heritage,0,230,0.0,available
+63775,The Woods,0,39,0.0,available
+44189,Trace Ridge,1,458,2.183,available
+69957,Trail Lake Estates,1,389,2.571,available
+44298,Trailwood Estates,2,533,3.752,available
+66984,Trinity Heights,0,88,0.0,available
+48974,Twin Mill Farms,1,356,2.809,available
+44047,United Riverside,2,687,2.911,available
+44080,University Place,0,161,0.0,available
+44081,University West,0,409,0.0,available
+45752,Uptown,0,342,0.0,available
+44325,Valley Brook Estates,3,696,4.31,available
+44327,Valley Ridge,0,142,0.0,available
+69955,Ventana HOA,2,1374,1.456,available
+44090,Vicki Lane-Bowie Street,0,90,0.0,available
+44221,Village Creek,0,142,0.0,available
+64983,Villages of Eagle Mountain,1,456,2.193,available
+44173,Villages of Stonegate I,0,63,0.0,available
+44191,Villages of Stonegate II,0,135,0.0,available
+44220,Villages of Sunset Pointe,0,261,0.0,available
+44181,Villages of Woodland Springs,7,4713,1.485,available
+44073,Vintage Riverside,3,1246,2.408,available
+44285,Vista Greens,0,341,0.0,available
+44230,Vista Meadows,0,579,0.0,available
+44126,Vista Ridge,0,89,0.0,available
+68193,Walsh HOA,0,2175,0.0,available
+44313,WatersBend,1,778,1.285,available
+44261,Waterview at Enchanted Bay,0,135,0.0,available
+44082,Wedgwood East,2,1808,1.106,available
+44120,Wedgwood South,2,613,3.263,available
+44188,Wedgwood Square,7,2190,3.196,available
+57773,Wellington Point,0,129,0.0,available
+44089,West Byers,0,350,0.0,available
+47772,West Fork Ranch,0,1247,0.0,available
+44083,West Meadowbrook,16,3381,4.732,available
+44084,Westcliff & Westcliff West,5,1275,3.922,available
+44085,Western Hills North,0,491,0.0,available
+44251,Westland Texas,0,466,0.0,available
+44086,White Lake Hills,3,583,5.146,available
+44175,Willow Creek,2,666,3.003,available
+66183,Willow Lake,0,66,0.0,available
+44196,Willow Wood,0,177,0.0,available
+44207,Wilshire Valley,0,201,0.0,available
+44284,Winchester Park,0,229,0.0,available
+44087,Woodhaven,10,849,11.779,available
+47371,Woodland Enclave,0,83,0.0,available
+44091,Worth Heights,4,1576,2.538,available

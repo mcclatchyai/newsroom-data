@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fort Worth map preview</title><style>body{max-width:1050px;margin:auto;padding:12px;color:#183c50;font:16px/1.4 Arial,sans-serif}h1{font:bold 1.6rem Georgia,serif}button{font:inherit;padding:6px 12px}textarea{width:100%}iframe{width:100%;border:0;height:78vh;min-height:520px}</style></head><body>
+<h1>Fort Worth code violation records by neighborhood</h1><p>Dated edition · 2026-12-07</p><p>Copy HTML embeds the daily map in CUE. The same embed shows each new edition when it is published.</p>
+<button id="copy" type="button">Copy HTML</button> <span role="status" id="feedback"></span><textarea hidden readonly aria-label="CUE embed HTML" id="code"></textarea>
+<iframe title="Fort Worth code violation map" src="map.html"></iframe><script>
+const snippet="\u003ciframe title=\"Fort Worth code violation records by neighborhood\" src=\"https://mcclatchyai.github.io/newsroom-data/maps/fort-worth-code-violations/v1/testing/daily/map.html\" width=\"100%\" height=\"920\" style=\"border:0\" loading=\"lazy\">\u003c/iframe>";
+document.getElementById('copy').onclick=async()=>{
+    const code=document.getElementById('code'),feedback=document.getElementById('feedback');
+    try {await navigator.clipboard.writeText(snippet);feedback.textContent='Daily embed copied.'}
+    catch {code.hidden=false;code.value=snippet;code.select();let copied=false;
+        try {copied=document.execCommand('copy')} catch {}
+        feedback.textContent=copied?'Daily embed copied.':'Select and copy the HTML below.'}
+};
+</script></body></html>
