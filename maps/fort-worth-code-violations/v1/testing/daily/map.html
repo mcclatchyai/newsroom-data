@@ -57,8 +57,8 @@ frame.addEventListener('load', () => {
 });
 if (!initialViews) {
     const editions = new URL('../editions/', location.href);
-    // Older sessions can point to the same day with sources that refuse to open in a frame.
-    const cacheKey = 'fort-worth-city-windows/v3:' + editions.href;
+    // A same-day correction needs a fresh cache key so prior sessions can load it.
+    const cacheKey = 'fort-worth-city-windows/v4:' + editions.href;
     const sha = /^[a-f0-9]{64}$/;
     const validatePointer = pointer => {
         if (!pointer || !/^\d{4}-\d{2}-\d{2}$/.test(pointer.date) || pointer.defaultDays !== 15 ||
