@@ -1,0 +1,185 @@
+{
+  "member": {
+    "action_breakdown": {
+      "buy": 2,
+      "sell": 1
+    },
+    "asset_type": "ptr_member_profile",
+    "campaign_url": "",
+    "caveats": [
+      "PTR values are ranges, so volume is estimated from reported ranges.",
+      "Market movement is context only and does not establish motive, profit, wrongdoing, or use of nonpublic information.",
+      "Roster metadata is optional and should be verified before publication."
+    ],
+    "chamber": "House",
+    "display_name": "Hon. Suzan K. DelBene",
+    "district": "WA01",
+    "facebook": "",
+    "member_id": "suzan_k_delbene-wa-wa01",
+    "member_name": "Hon. Suzan K. DelBene",
+    "metadata_source": "",
+    "monthly_activity": [
+      {
+        "buy": 1,
+        "estimated_max": 1000000.0,
+        "label": "Nov 2026",
+        "month": "2026-11",
+        "other": 0,
+        "sell": 1,
+        "trades": 2
+      },
+      {
+        "buy": 1,
+        "estimated_max": 50000.0,
+        "label": "Oct 2032",
+        "month": "2032-10",
+        "other": 0,
+        "sell": 0,
+        "trades": 1
+      }
+    ],
+    "news_context": [],
+    "official_url": "",
+    "owner_breakdown": {
+      "JT": 3
+    },
+    "party": "",
+    "photo_url": "",
+    "price_backdrops": [],
+    "price_movements": [],
+    "recent_trades": [
+      {
+        "estimated_max": 50000.0,
+        "estimated_min": 15001.0,
+        "filed_after_days": -2118.0,
+        "filing_id": "20037982",
+        "issuer": "Black Belt Energy Gas Dist Ala Gas 5.00% Proj Rev BDS Ser. 2026 M-1",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "JT",
+        "published_date": "12/14/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$15,001 - $50,000",
+        "ticker": "GS",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "10/01/2032",
+        "transaction_id": "f5f5b882f976053c",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 500000.0,
+        "estimated_min": 250001.0,
+        "filed_after_days": 28.0,
+        "filing_id": "20037982",
+        "issuer": "Charlotte NC WTR & SWR Sys Rev BDS Ser. 5.00% Due 07/01/2038",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "JT",
+        "published_date": "12/14/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$250,001 - $500,000",
+        "ticker": "GS",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "11/16/2026",
+        "transaction_id": "fd369bbbd778e4ca",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 500000.0,
+        "estimated_min": 250001.0,
+        "filed_after_days": 28.0,
+        "filing_id": "20037982",
+        "issuer": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "JT",
+        "published_date": "12/14/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$250,001 - $500,000",
+        "ticker": "GS",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "11/16/2026",
+        "transaction_id": "848d09a40cac16f7",
+        "type": "sell"
+      }
+    ],
+    "related_insights": [],
+    "schema_version": 1,
+    "state": "WA",
+    "stats": {
+      "estimated_max_volume": 1050000.0,
+      "estimated_min_volume": 515003.0,
+      "filings": 1,
+      "flagged_trades": 0,
+      "issuers": 3,
+      "last_traded": "10/01/2032",
+      "market_context_available": 0,
+      "news_context_available": 0,
+      "tickers": 1,
+      "trades": 3
+    },
+    "top_issuers": [
+      {
+        "count": 1,
+        "issuer": "Black Belt Energy Gas Dist Ala Gas 5.00% Proj Rev BDS Ser. 2026 M-1"
+      },
+      {
+        "count": 1,
+        "issuer": "Charlotte NC WTR & SWR Sys Rev BDS Ser. 5.00% Due 07/01/2038"
+      },
+      {
+        "count": 1,
+        "issuer": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051"
+      }
+    ],
+    "top_tickers": [
+      {
+        "count": 3,
+        "ticker": "GS"
+      }
+    ],
+    "trade_activity_by_date": [
+      {
+        "buy": 1,
+        "estimated_max": 1000000.0,
+        "estimated_min": 500002.0,
+        "other": 0,
+        "sell": 1,
+        "traded_date": "2026-11-16",
+        "trades": 2
+      },
+      {
+        "buy": 1,
+        "estimated_max": 50000.0,
+        "estimated_min": 15001.0,
+        "other": 0,
+        "sell": 0,
+        "traded_date": "2032-10-01",
+        "trades": 1
+      }
+    ],
+    "twitter": "",
+    "youtube": ""
+  },
+  "public_metadata": {
+    "bundle": "ptr_public_v2",
+    "cache_ttl_seconds": 900,
+    "data_version": "20261216T143736Z",
+    "environment": "testing",
+    "generated_at": "2026-12-16T14:39:05Z",
+    "project": "ptr",
+    "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/suzan_k_delbene-wa-wa01.json",
+    "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
+    "schema_version": 1,
+    "stale_after": "2026-12-16T14:54:05Z"
+  }
+}

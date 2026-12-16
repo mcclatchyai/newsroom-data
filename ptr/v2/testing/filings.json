@@ -2,43 +2,44 @@
   "filings": [
     {
       "action_counts": {
-        "Purchase": 1
+        "Purchase": 2,
+        "Sale": 1
       },
-      "action_counts_json": "{\"Purchase\": 1}",
-      "disclosure_lag_days": 18,
-      "district": "TX37",
-      "estimated_max_total": 15000,
-      "estimated_min_total": 1001,
-      "filing_date": "12/04/2026",
-      "filing_id": "20037960",
+      "action_counts_json": "{\"Purchase\": 2, \"Sale\": 1}",
+      "disclosure_lag_days": 28,
+      "district": "WA01",
+      "estimated_max_total": 1050000,
+      "estimated_min_total": 515003,
+      "filing_date": "12/14/2026",
+      "filing_id": "20037982",
       "filing_type": "P",
-      "ingested_at": "2026-12-07T20:21:15Z",
-      "member_name": "Hon. Lloyd Doggett",
-      "pdf_sha256": "de709d793b5331e65adcbd969aa31a59f172096a0b6fbc692dd367a5c9edde14",
-      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+      "ingested_at": "2026-12-16T14:35:22Z",
+      "member_name": "Hon. Suzan K. DelBene",
+      "pdf_sha256": "caf68418c03ab4a860561861b6e04f6cfbe82bacf3a60939e811493e87c57a11",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
       "possible_late": false,
       "schema_version": "1",
       "source": "house_disclosure_pdf",
-      "state": "TX",
+      "state": "WA",
       "tickers": [
-        "PG"
+        "GS"
       ],
-      "tickers_json": "[\"PG\"]",
-      "transaction_count": 1,
-      "transaction_date_max": "2026-11-16",
+      "tickers_json": "[\"GS\"]",
+      "transaction_count": 3,
+      "transaction_date_max": "2032-10-01",
       "transaction_date_min": "2026-11-16"
     }
   ],
   "public_metadata": {
     "bundle": "ptr_public_v2",
     "cache_ttl_seconds": 900,
-    "data_version": "20261207T202349Z",
+    "data_version": "20261216T143736Z",
     "environment": "testing",
-    "generated_at": "2026-12-07T20:25:11Z",
+    "generated_at": "2026-12-16T14:39:05Z",
     "project": "ptr",
     "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/filings.json",
     "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
     "schema_version": 1,
-    "stale_after": "2026-12-07T20:40:11Z"
+    "stale_after": "2026-12-16T14:54:05Z"
   }
 }

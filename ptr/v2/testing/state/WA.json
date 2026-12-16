@@ -1,0 +1,222 @@
+{
+  "context_packet_count": 3,
+  "context_packets": [
+    {
+      "filing_id": "20037982",
+      "issuer_name": "Black Belt Energy Gas Dist Ala Gas 5.00% Proj Rev BDS Ser. 2026 M-1",
+      "packet_version": 1,
+      "source_links": [
+        {
+          "label": "Source disclosure PDF",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf"
+        },
+        {
+          "label": "House Ethics PTR guidance",
+          "url": "https://ethics.house.gov/periodic-transaction-report-calculator/"
+        },
+        {
+          "label": "USAspending API docs",
+          "url": "https://api.usaspending.gov/docs/"
+        },
+        {
+          "label": "Senate LDA downloadable data",
+          "url": "https://www.senate.gov/legislative/Public_Disclosure/database_download.htm"
+        },
+        {
+          "label": "SEC EDGAR APIs",
+          "url": "https://www.sec.gov/edgar/sec-api-documentation"
+        }
+      ],
+      "status": "source_only",
+      "ticker": "GS",
+      "transaction_id": "f5f5b882f976053c"
+    },
+    {
+      "filing_id": "20037982",
+      "issuer_name": "Charlotte NC WTR & SWR Sys Rev BDS Ser. 5.00% Due 07/01/2038",
+      "packet_version": 1,
+      "source_links": [
+        {
+          "label": "Source disclosure PDF",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf"
+        },
+        {
+          "label": "House Ethics PTR guidance",
+          "url": "https://ethics.house.gov/periodic-transaction-report-calculator/"
+        },
+        {
+          "label": "USAspending API docs",
+          "url": "https://api.usaspending.gov/docs/"
+        },
+        {
+          "label": "Senate LDA downloadable data",
+          "url": "https://www.senate.gov/legislative/Public_Disclosure/database_download.htm"
+        },
+        {
+          "label": "SEC EDGAR APIs",
+          "url": "https://www.sec.gov/edgar/sec-api-documentation"
+        }
+      ],
+      "status": "source_only",
+      "ticker": "GS",
+      "transaction_id": "fd369bbbd778e4ca"
+    },
+    {
+      "filing_id": "20037982",
+      "issuer_name": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051",
+      "packet_version": 1,
+      "source_links": [
+        {
+          "label": "Source disclosure PDF",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf"
+        },
+        {
+          "label": "House Ethics PTR guidance",
+          "url": "https://ethics.house.gov/periodic-transaction-report-calculator/"
+        },
+        {
+          "label": "USAspending API docs",
+          "url": "https://api.usaspending.gov/docs/"
+        },
+        {
+          "label": "Senate LDA downloadable data",
+          "url": "https://www.senate.gov/legislative/Public_Disclosure/database_download.htm"
+        },
+        {
+          "label": "SEC EDGAR APIs",
+          "url": "https://www.sec.gov/edgar/sec-api-documentation"
+        }
+      ],
+      "status": "source_only",
+      "ticker": "GS",
+      "transaction_id": "848d09a40cac16f7"
+    }
+  ],
+  "filings": [
+    {
+      "action_counts": {
+        "Purchase": 2,
+        "Sale": 1
+      },
+      "action_counts_json": "{\"Purchase\": 2, \"Sale\": 1}",
+      "disclosure_lag_days": 28,
+      "district": "WA01",
+      "estimated_max_total": 1050000,
+      "estimated_min_total": 515003,
+      "filing_date": "12/14/2026",
+      "filing_id": "20037982",
+      "filing_type": "P",
+      "ingested_at": "2026-12-16T14:35:22Z",
+      "member_name": "Hon. Suzan K. DelBene",
+      "pdf_sha256": "caf68418c03ab4a860561861b6e04f6cfbe82bacf3a60939e811493e87c57a11",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+      "possible_late": false,
+      "schema_version": "1",
+      "source": "house_disclosure_pdf",
+      "state": "WA",
+      "tickers": [
+        "GS"
+      ],
+      "tickers_json": "[\"GS\"]",
+      "transaction_count": 3,
+      "transaction_date_max": "2032-10-01",
+      "transaction_date_min": "2026-11-16"
+    }
+  ],
+  "public_metadata": {
+    "bundle": "ptr_public_v2",
+    "cache_ttl_seconds": 900,
+    "data_version": "20261216T143736Z",
+    "environment": "testing",
+    "generated_at": "2026-12-16T14:39:05Z",
+    "project": "ptr",
+    "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/state/WA.json",
+    "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
+    "schema_version": 1,
+    "stale_after": "2026-12-16T14:54:05Z"
+  },
+  "state": "WA",
+  "transactions": [
+    {
+      "action": "Purchase",
+      "amount_range": "$15,001 - $50,000",
+      "disclosure_lag_days": -2118,
+      "district": "WA01",
+      "estimated_max": 50000,
+      "estimated_min": 15001,
+      "filed_after_due_date": false,
+      "filing_date": "12/14/2026",
+      "filing_id": "20037982",
+      "filing_type": "P",
+      "ingested_at": "2026-12-16T14:35:22Z",
+      "issuer_name": "Black Belt Energy Gas Dist Ala Gas 5.00% Proj Rev BDS Ser. 2026 M-1",
+      "member_name": "Hon. Suzan K. DelBene",
+      "notification_date": "11/20/2026",
+      "owner": "JT",
+      "page": 1,
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+      "schema_version": "1",
+      "source": "house_disclosure_pdf",
+      "source_quote": "P 11/20/202611/20/2026$15,001 - $50,000",
+      "state": "WA",
+      "stock_act_due_date": "2026-12-20",
+      "ticker": "GS",
+      "transaction_date": "10/01/2032",
+      "transaction_id": "f5f5b882f976053c"
+    },
+    {
+      "action": "Purchase",
+      "amount_range": "$250,001 - $500,000",
+      "disclosure_lag_days": 28,
+      "district": "WA01",
+      "estimated_max": 500000,
+      "estimated_min": 250001,
+      "filed_after_due_date": false,
+      "filing_date": "12/14/2026",
+      "filing_id": "20037982",
+      "filing_type": "P",
+      "ingested_at": "2026-12-16T14:35:22Z",
+      "issuer_name": "Charlotte NC WTR & SWR Sys Rev BDS Ser. 5.00% Due 07/01/2038",
+      "member_name": "Hon. Suzan K. DelBene",
+      "notification_date": "11/16/2026",
+      "owner": "JT",
+      "page": 1,
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+      "schema_version": "1",
+      "source": "house_disclosure_pdf",
+      "source_quote": "P 11/16/202611/16/2026 $250,001 - $500,000",
+      "state": "WA",
+      "stock_act_due_date": "2026-12-16",
+      "ticker": "GS",
+      "transaction_date": "11/16/2026",
+      "transaction_id": "fd369bbbd778e4ca"
+    },
+    {
+      "action": "Sale",
+      "amount_range": "$250,001 - $500,000",
+      "disclosure_lag_days": 28,
+      "district": "WA01",
+      "estimated_max": 500000,
+      "estimated_min": 250001,
+      "filed_after_due_date": false,
+      "filing_date": "12/14/2026",
+      "filing_id": "20037982",
+      "filing_type": "P",
+      "ingested_at": "2026-12-16T14:35:22Z",
+      "issuer_name": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051",
+      "member_name": "Hon. Suzan K. DelBene",
+      "notification_date": "11/16/2026",
+      "owner": "JT",
+      "page": 1,
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+      "schema_version": "1",
+      "source": "house_disclosure_pdf",
+      "source_quote": "S 11/16/202611/16/2026 $250,001 - $500,000",
+      "state": "WA",
+      "stock_act_due_date": "2026-12-16",
+      "ticker": "GS",
+      "transaction_date": "11/16/2026",
+      "transaction_id": "848d09a40cac16f7"
+    }
+  ]
+}
