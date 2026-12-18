@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fort Worth code violation records by neighborhood</title>
-<style>*{box-sizing:border-box}body{margin:0;color:#193440;font:16px/1.45 Arial,sans-serif}label[hidden]{display:none}label{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#f2f6f8;font-weight:600}select,button{font:inherit;padding:5px 8px}iframe{width:100%;border:0;min-height:900px}[role=status]:not(:empty),#retry{margin:10px 16px}</style></head><body>
+<style>*{box-sizing:border-box}body{margin:0;color:#193440;font:16px/1.45 Arial,sans-serif}label[hidden]{display:none}label{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#f2f6f8;font-weight:600}select,button{font:inherit;padding:5px 8px}iframe{width:100%;border:0;min-height:900px}[role=status]:not(:empty),#retry{margin:10px 16px}#status.late{background:#fff4d6;border-left:4px solid #ad6000;color:#4c320a;padding:10px 14px;font-weight:bold}</style></head><body>
 <label>City time window <select id="window" disabled><option value="2">2 days</option><option value="7">7 days</option><option value="15" selected>15 days</option><option value="30">30 days</option></select></label><div id="status" role="status">Loading the latest Fort Worth neighborhood map…</div><button id="retry" type="button" hidden>Retry latest map</button>
 <iframe id="view" title="Fort Worth neighborhood map" hidden></iframe><script id="initial-views" type="application/json">null</script>
 <script>// This script is inlined in the isolated map document. Dated and offline views have no pointer dependency.
@@ -58,7 +58,7 @@ frame.addEventListener('load', () => {
 if (!initialViews) {
     const editions = new URL('../editions/', location.href);
     // A same-day correction needs a fresh cache key so prior sessions can load it.
-    const cacheKey = 'fort-worth-city-windows/v4:' + editions.href;
+    const cacheKey = 'fort-worth-city-windows/v5:' + editions.href;
     const sha = /^[a-f0-9]{64}$/;
     const validatePointer = pointer => {
         if (!pointer || !/^\d{4}-\d{2}-\d{2}$/.test(pointer.date) || pointer.defaultDays !== 15 ||
@@ -109,9 +109,34 @@ if (!initialViews) {
     let previous = null;
     let previousViews = null;
     let pending = false;
+    let verified = false;
+    // Match the independent morning check regardless of the reader’s time zone.
+    const eastern = new Intl.DateTimeFormat('en-US', {
+        timeZone:'America/New_York', year:'numeric', month:'2-digit', day:'2-digit',
+        hour:'2-digit', minute:'2-digit', hourCycle:'h23'
+    });
+    function checkFreshness() {
+        if (pending || !verified) return;
+        const fields = Object.fromEntries(eastern.formatToParts(new Date()).map(part => [part.type,part.value]));
+        const beforeCheck = 60 * Number(fields.hour) + Number(fields.minute) < 7 * 60 + 30;
+        // Subtract a calendar day, even at month boundaries and daylight saving changes.
+        const due = new Date(Date.UTC(+fields.year, +fields.month - 1, +fields.day - Number(beforeCheck)));
+        const day = previous.pointer.date;
+        const late = day < due.toISOString().slice(0,10);
+        const label = new Date(day + 'T00:00:00Z').toLocaleDateString('en-US', {dateStyle:'long',timeZone:'UTC'});
+        const message = late ? 'The daily update is late. You’re seeing the ' + label + ' edition.' : '';
+        if (status.textContent !== message) status.textContent = message;
+        status.className = late ? 'late' : '';
+        retry.hidden = !late;
+    }
+    globalThis.setInterval?.(checkFreshness, 60000);
+    globalThis.addEventListener?.('pageshow', checkFreshness);
+    document.addEventListener?.('visibilitychange', checkFreshness);
     async function refresh() {
         if (pending) return;
         pending = true;
+        verified = false;
+        status.className = '';
         retry.hidden = true;
         status.textContent = 'Loading the latest Fort Worth neighborhood map…';
         const controller = new AbortController();
@@ -130,7 +155,7 @@ if (!initialViews) {
             previousViews = urls;
             remember(previous);
             show(urls);
-            status.textContent = '';
+            verified = true;
         } catch {
             // A weekday snapshot can expire. Only offer a cached fallback if its files still exist.
             let fallback = previousViews;
@@ -145,7 +170,11 @@ if (!initialViews) {
             status.textContent = fallback ? 'The latest update is unavailable. Showing the verified '+previous.pointer.date+' edition.' :
                 'The daily map could not load.';
             retry.hidden = false;
-        } finally { clearTimeout(timeout); pending = false; }
+        } finally {
+            clearTimeout(timeout);
+            pending = false;
+            checkFreshness();
+        }
     }
     refreshCurrent = refresh;
     retry.addEventListener('click',refresh);
