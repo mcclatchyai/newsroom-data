@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fort Worth code violation records by neighborhood</title>
-<style>*{box-sizing:border-box}body{margin:0;color:#193440;font:16px/1.45 Arial,sans-serif}label[hidden]{display:none}label{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#f2f6f8;font-weight:600}select,button{font:inherit;padding:5px 8px}iframe{width:100%;border:0;min-height:900px}[role=status]:not(:empty),#retry{margin:10px 16px}#status.late{background:#fff4d6;border-left:4px solid #ad6000;color:#4c320a;padding:10px 14px;font-weight:bold}</style></head><body>
+<style>*{box-sizing:border-box}body{display:flow-root;margin:0;color:#193440;font:16px/1.45 Arial,sans-serif}label[hidden]{display:none}label{display:flex;align-items:center;gap:10px;padding:10px 16px;background:#f2f6f8;font-weight:600}select,button{font:inherit;padding:5px 8px}iframe{display:block;width:100%;border:0;min-height:420px}iframe[hidden]{display:none}[role=status]:not(:empty),#retry{margin:10px 16px}#status.late{background:#fff4d6;border-left:4px solid #ad6000;color:#4c320a;padding:10px 14px;font-weight:bold}</style></head><body>
 <label>City time window <select id="window" disabled><option value="2">2 days</option><option value="7">7 days</option><option value="15" selected>15 days</option><option value="30">30 days</option></select></label><div id="status" role="status">Loading the latest Fort Worth neighborhood map…</div><button id="retry" type="button" hidden>Retry latest map</button>
 <iframe id="view" title="Fort Worth neighborhood map" hidden></iframe><script id="initial-views" type="application/json">null</script>
 <script>// This script is inlined in the isolated map document. Dated and offline views have no pointer dependency.
@@ -12,6 +12,23 @@ const days = ['2','7','15','30'];
 let views = initialViews;
 let observer;
 let refreshCurrent;
+// The CUE article is a different origin. Report dimensions only to our
+// direct parent, and only after it requests sizing. Never use viewport height
+// to size the contents: the parent sets that height in response to this message.
+if (globalThis.parent && parent !== globalThis && globalThis.ResizeObserver) {
+    let receiver;
+    const measure = () => {
+        const height = Math.ceil(document.body.getBoundingClientRect().height);
+        if (height > 0) parent.postMessage({action:'fw-map-height', height}, receiver);
+    };
+    const sizes = new ResizeObserver(measure);
+    globalThis.addEventListener('message', event => {
+        if (event.source !== parent || event.data !== 'fw-measure-map') return;
+        receiver = event.origin === 'null' ? '*' : event.origin;
+        sizes.observe(document.body);
+        measure();
+    });
+}
 let fragment = '';
 function showWindow(urls) {
     const target = urls[select.value] + fragment;
@@ -58,7 +75,7 @@ frame.addEventListener('load', () => {
 if (!initialViews) {
     const editions = new URL('../editions/', location.href);
     // A same-day correction needs a fresh cache key so prior sessions can load it.
-    const cacheKey = 'fort-worth-city-windows/v5:' + editions.href;
+    const cacheKey = 'fort-worth-city-windows/v6:' + editions.href;
     const sha = /^[a-f0-9]{64}$/;
     const validatePointer = pointer => {
         if (!pointer || !/^\d{4}-\d{2}-\d{2}$/.test(pointer.date) || pointer.defaultDays !== 15 ||
