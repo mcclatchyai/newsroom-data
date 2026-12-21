@@ -505,6 +505,19 @@
     "query": "1102 A ST #104 Tacoma WA 98402 United States Tacoma 98402",
     "status": "ok"
   },
+  "1102 a st ste 220 tacoma wa 98402 united states tacoma 98402": {
+    "formatted_address": "1102 A St #220, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.2532899,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4373971,
+    "place_id": "ChIJk08ZIqBVkFQRPTcRoTjw440",
+    "provider": "google_geocoding",
+    "query": "1102 A ST STE 220 Tacoma WA 98402 United States Tacoma 98402",
+    "status": "ok"
+  },
   "1102 s yakima ave tacoma wa 98405 united states tacoma 98405": {
     "formatted_address": "1102 S Yakima Ave, Tacoma, WA 98405, USA",
     "geocode_precision": "rooftop",
@@ -914,6 +927,19 @@
     "place_id": "ChIJpb2g85L9kFQRq_kXVaIEc_Q",
     "provider": "google_geocoding",
     "query": "12115 Canyon RD E Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
+  "12118 meridian ave e puyallup wa 98373 united states puyallup 98373": {
+    "formatted_address": "12118 S Meridian, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:11Z",
+    "latitude": 47.1459087,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2934922,
+    "place_id": "ChIJ1-Lrq_j8kFQRgrYQEQIeJEw",
+    "provider": "google_geocoding",
+    "query": "12118 Meridian AVE E Puyallup WA 98373 United States Puyallup 98373",
     "status": "ok"
   },
   "12134 pacific hwy sw lakewood wa 98499 lakewood 98499": {
@@ -3593,6 +3619,19 @@
     ],
     "status": "partial_match"
   },
+  "3750 s meridian puyallup wa 98373 united states puyallup 98373": {
+    "formatted_address": "3750 S Meridian, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:11Z",
+    "latitude": 47.1560019,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2935945,
+    "place_id": "ChIJh9N-21r8kFQRGfzZTfex0UA",
+    "provider": "google_geocoding",
+    "query": "3750 S Meridian Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
   "3801 mckinley ave tacoma wa 98404 united states tacoma 98404": {
     "formatted_address": "3801 E McKinley Ave, Tacoma, WA 98404, USA",
     "geocode_precision": "rooftop",
@@ -5540,6 +5579,19 @@
     "query": "8102 Zircon Dr SW Lakewood WA 98498 United States Lakewood 98498",
     "status": "ok"
   },
+  "813 academy st sumner wa 98390 sumner 98390": {
+    "formatted_address": "813 Academy St, Sumner, WA 98390, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.2012076,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2437317,
+    "place_id": "ChIJTbAJwtn7kFQR9tkZG7dauQ0",
+    "provider": "google_geocoding",
+    "query": "813 ACADEMY ST Sumner WA 98390 Sumner 98390",
+    "status": "ok"
+  },
   "820 s 38th st tacoma wa 98418 united states tacoma 98418": {
     "formatted_address": "820 S 38th St, Tacoma, WA 98418, USA",
     "geocoded_at_utc": "2026-05-21T20:41:32Z",
@@ -5803,6 +5855,19 @@
     "place_id": "ChIJGeKYi6BVkFQR2FQBEDdZq9A",
     "provider": "google_geocoding",
     "query": "901 Broadway STE 700 Tacoma WA 98402 United States Tacoma 98402",
+    "status": "ok"
+  },
+  "9016 154th avct nw lakebay wa 98349 united states lakebay 98349": {
+    "formatted_address": "9016 154th Ave court NW, Home, WA 98349, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.3392932,
+    "location_type": "ROOFTOP",
+    "longitude": -122.7442835,
+    "place_id": "ChIJgYynyjmykVQRSB41KYGdkvo",
+    "provider": "google_geocoding",
+    "query": "9016 154th AVCT NW Lakebay WA 98349 United States Lakebay 98349",
     "status": "ok"
   },
   "9023 key peninsula hwy nw lakebay wa 98349 lakebay 98349": {
@@ -7306,6 +7371,32 @@
     "place_id": "ChIJsZa_oXpVkFQRgW8NlD1gqMk",
     "provider": "google_geocoding",
     "query": "2302 FAWCETT AVE Tacoma WA 98402 Tacoma 98402",
+    "status": "ok"
+  },
+  "FEP2026-00252": {
+    "formatted_address": "813 Academy St, Sumner, WA 98390, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.2012076,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2437317,
+    "place_id": "ChIJTbAJwtn7kFQR9tkZG7dauQ0",
+    "provider": "google_geocoding",
+    "query": "813 ACADEMY ST Sumner WA 98390 Sumner 98390",
+    "status": "ok"
+  },
+  "FEP2026-00252|844781": {
+    "formatted_address": "813 Academy St, Sumner, WA 98390, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.2012076,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2437317,
+    "place_id": "ChIJTbAJwtn7kFQR9tkZG7dauQ0",
+    "provider": "google_geocoding",
+    "query": "813 ACADEMY ST Sumner WA 98390 Sumner 98390",
     "status": "ok"
   },
   "FEP2026-00267": {
@@ -9436,6 +9527,32 @@
     "place_id": "ChIJWxHyZQxVkFQR0fj82dDNKZc",
     "provider": "google_geocoding",
     "query": "911 S 11th St Tacoma WA 98405 United States Tacoma 98405",
+    "status": "ok"
+  },
+  "PR0001712": {
+    "formatted_address": "3750 S Meridian, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:11Z",
+    "latitude": 47.1560019,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2935945,
+    "place_id": "ChIJh9N-21r8kFQRGfzZTfex0UA",
+    "provider": "google_geocoding",
+    "query": "3750 S Meridian Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
+  "PR0001712|862976": {
+    "formatted_address": "3750 S Meridian, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:11Z",
+    "latitude": 47.1560019,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2935945,
+    "place_id": "ChIJh9N-21r8kFQRGfzZTfex0UA",
+    "provider": "google_geocoding",
+    "query": "3750 S Meridian Puyallup WA 98373 United States Puyallup 98373",
     "status": "ok"
   },
   "PR0001759": {
@@ -14674,6 +14791,32 @@
     "query": "757 S 38th ST Tacoma WA 98418 United States Tacoma 98418",
     "status": "ok"
   },
+  "PR0038249": {
+    "formatted_address": "12118 S Meridian, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:11Z",
+    "latitude": 47.1459087,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2934922,
+    "place_id": "ChIJ1-Lrq_j8kFQRgrYQEQIeJEw",
+    "provider": "google_geocoding",
+    "query": "12118 Meridian AVE E Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
+  "PR0038249|836014": {
+    "formatted_address": "12118 S Meridian, Puyallup, WA 98373, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:11Z",
+    "latitude": 47.1459087,
+    "location_type": "ROOFTOP",
+    "longitude": -122.2934922,
+    "place_id": "ChIJ1-Lrq_j8kFQRgrYQEQIeJEw",
+    "provider": "google_geocoding",
+    "query": "12118 Meridian AVE E Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
   "PR0038262": {
     "formatted_address": "5003 Tacoma Mall Blvd #102, Tacoma, WA 98409, USA",
     "geocode_precision": "rooftop",
@@ -15424,6 +15567,32 @@
     "place_id": "ChIJQbKZ3EX_kFQRjtuujtIrw_c",
     "provider": "google_geocoding",
     "query": "4602 20th ST E Fife WA 98424 United States Fife 98424",
+    "status": "ok"
+  },
+  "PR0038982": {
+    "formatted_address": "9016 154th Ave court NW, Home, WA 98349, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.3392932,
+    "location_type": "ROOFTOP",
+    "longitude": -122.7442835,
+    "place_id": "ChIJgYynyjmykVQRSB41KYGdkvo",
+    "provider": "google_geocoding",
+    "query": "9016 154th AVCT NW Lakebay WA 98349 United States Lakebay 98349",
+    "status": "ok"
+  },
+  "PR0038982|796256": {
+    "formatted_address": "9016 154th Ave court NW, Home, WA 98349, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.3392932,
+    "location_type": "ROOFTOP",
+    "longitude": -122.7442835,
+    "place_id": "ChIJgYynyjmykVQRSB41KYGdkvo",
+    "provider": "google_geocoding",
+    "query": "9016 154th AVCT NW Lakebay WA 98349 United States Lakebay 98349",
     "status": "ok"
   },
   "PR0038994": {
@@ -16582,6 +16751,32 @@
     "place_id": "Ei4xNzUzMCBNZXJpZGlhbiBFIGExMDEsIFB1eWFsbHVwLCBXQSA5ODM3NSwgVVNBIiAaHgoWChQKEgm3eeN3suKQVBEH4C9wJ-rH-RIEYTEwMQ",
     "provider": "google_geocoding",
     "query": "17530 Meridian E #A101 Puyallup WA 98373 United States Puyallup 98373",
+    "status": "ok"
+  },
+  "PR0039711": {
+    "formatted_address": "1102 A St #220, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.2532899,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4373971,
+    "place_id": "ChIJk08ZIqBVkFQRPTcRoTjw440",
+    "provider": "google_geocoding",
+    "query": "1102 A ST STE 220 Tacoma WA 98402 United States Tacoma 98402",
+    "status": "ok"
+  },
+  "PR0039711|859814": {
+    "formatted_address": "1102 A St #220, Tacoma, WA 98402, USA",
+    "geocode_precision": "rooftop",
+    "geocode_rule_version": "address-level-geometric-center-v1",
+    "geocoded_at_utc": "2026-12-21T14:29:10Z",
+    "latitude": 47.2532899,
+    "location_type": "ROOFTOP",
+    "longitude": -122.4373971,
+    "place_id": "ChIJk08ZIqBVkFQRPTcRoTjw440",
+    "provider": "google_geocoding",
+    "query": "1102 A ST STE 220 Tacoma WA 98402 United States Tacoma 98402",
     "status": "ok"
   },
   "PR0039717": {
