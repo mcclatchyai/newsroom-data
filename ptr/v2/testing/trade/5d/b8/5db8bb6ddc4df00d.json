@@ -1,0 +1,1136 @@
+{
+  "context_packet": {
+    "filing_id": "20038037",
+    "ingested_at": "2026-12-21T20:36:00Z",
+    "issuer_name": "Vertiv Holdings, LLC Class A Common Stock",
+    "packet": {
+      "caveats": [
+        "PTRs are self-reported disclosures.",
+        "Dollar values are reported in ranges, not exact amounts.",
+        "A filing does not establish why a transaction was made or whether nonpublic information was used."
+      ],
+      "evidence_context": {
+        "caveats": [
+          "Evidence context is a reporter check, not evidence of motive or improper trading.",
+          "Company-to-government entity matching is conservative and should be verified before publication."
+        ],
+        "lda_context": {
+          "public_search_url": "https://lda.senate.gov/filings/public/filing/search/?client_name=Vertiv+Holdings%2C+LLC+Class+A+Common+Stock",
+          "query_payload": {
+            "client_name": "Vertiv Holdings, LLC Class A Common Stock",
+            "page_size": 5
+          },
+          "reason": "provider_error: HTTPSConnectionPool(host='lda.senate.gov', port=443): Max retries exceeded with url: /api/v1/filings/?client_name=Vertiv+Holdings%2C+LLC+Class+A+Common+Stock&page_size=5 (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fad425a1f00>: Failed to resolve 'lda.senate.gov' ([Errno -2] Name or service not known)\"))",
+          "records": [],
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "source_url": "https://lda.senate.gov/api/",
+          "status": "unavailable"
+        },
+        "member_committee_context": {
+          "committees": [],
+          "confidence": 0.85,
+          "member": {
+            "bioguide_id": "N000189",
+            "district": "4",
+            "match_method": "name_state_district",
+            "name": "Dan Newhouse",
+            "state": "WA"
+          },
+          "source_url": "https://github.com/unitedstates/congress-legislators",
+          "status": "available"
+        },
+        "reporter_flags": {
+          "committee_context_available": false,
+          "committee_overlap_check_needed": false,
+          "federal_awards_found": false,
+          "lobbying_records_found": false
+        },
+        "retrieved_at": "2026-12-21T20:36:00Z",
+        "sec_issuer_identity": {
+          "cik": "0001674101",
+          "confidence": 1.0,
+          "match_method": "ticker_exact",
+          "sec_title": "Vertiv Holdings Co",
+          "source_url": "https://www.sec.gov/files/company_tickers.json",
+          "status": "available",
+          "ticker": "VRT"
+        },
+        "source": "official",
+        "source_links": [
+          {
+            "label": "SEC EDGAR APIs",
+            "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+          },
+          {
+            "label": "SEC company tickers",
+            "url": "https://www.sec.gov/files/company_tickers.json"
+          },
+          {
+            "label": "USAspending API docs",
+            "url": "https://api.usaspending.gov/docs/"
+          },
+          {
+            "label": "LDA.gov API",
+            "url": "https://lda.senate.gov/api/"
+          },
+          {
+            "label": "unitedstates/congress-legislators",
+            "url": "https://github.com/unitedstates/congress-legislators"
+          }
+        ],
+        "status": "partial",
+        "usaspending_context": {
+          "awards": [],
+          "query_payload": {
+            "search_text": "Vertiv Holdings, LLC Class A Common Stock"
+          },
+          "reason": "no_recipient_candidates",
+          "recipient_candidates": [],
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "selected_recipient": null,
+          "source_url": "https://api.usaspending.gov/docs/",
+          "status": "unavailable"
+        }
+      },
+      "federal_context": {
+        "bills_or_hearings": [],
+        "committee_relevance": [],
+        "lobbying_records": [],
+        "sec_company_facts": [],
+        "status": "pending",
+        "usaspending_awards": []
+      },
+      "filing_id": "20038037",
+      "issuer": {
+        "name": "Vertiv Holdings, LLC Class A Common Stock",
+        "sec_cik": "",
+        "source": "disclosure_pdf",
+        "ticker": "VRT"
+      },
+      "market_context": {
+        "required_fields": [
+          "price_on_transaction_date",
+          "price_on_filing_date",
+          "price_on_alert_date",
+          "pct_change_trade_to_filing",
+          "pct_change_trade_to_alert",
+          "benchmark_symbol",
+          "benchmark_pct_change",
+          "source",
+          "retrieved_at"
+        ],
+        "status": "pending"
+      },
+      "member": {
+        "bioguide_id": "",
+        "district": "WA04",
+        "name": "Hon. Dan Newhouse",
+        "state": "WA"
+      },
+      "news_context": {
+        "filtered_out_count": 18,
+        "issuer_name": "Vertiv Holdings, LLC Class A Common Stock",
+        "min_relevance_score": 20,
+        "provider": "gdelt_doc_2_0",
+        "public_search_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Vertiv+Holdings+LLC%22+OR+VRT%29&mode=artlist&format=json&startdatetime=20261127000000&enddatetime=20270201235959&maxrecords=25&sort=DateDesc",
+        "query": "(\"Vertiv Holdings LLC\" OR VRT)",
+        "raw_result_count": 25,
+        "reporter_note": "Returned links are context for reporter review only. They do not establish motive, causation, wrongdoing, or use of nonpublic information.",
+        "result_count": 5,
+        "results": [
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261204T110000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "LIVE Ivan De Vadder sceptisch over slaagkansen van conclaaf :  Heel veel negatieve elementen",
+            "url": "https://www.vrt.be/vrtnws/nl/liveblog/ivan-de-vadder-sceptisch-over-slaagkansen-van-conclaaf-heel-ve~1796023339820/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261204T110000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al",
+            "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261204T110000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "LIVE Pilootproject met 500 internationale militairen in Gaza gaat komende weken van start :  Grootste stap van afgelopen maanden",
+            "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-militairen-in-gaza-gaat-kom~1787143375321/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261204T110000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "Heb jij al een BOB - sleutelhanger ? Dit zijn 4 weetjes over de iconische gele sleutelhanger",
+            "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weetjes-over-de-bob-sleutel-en-de-alcoholcontroles/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261201T013000Z",
+            "relevance_label": "low",
+            "relevance_score": 20,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "De Warmste Week roept Vlammetjessleutelhangers terug wegens verstikkingsgevaar",
+            "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/terugroepactie-vlammetjessleutelhangers/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within three weeks of reported trade date"
+            ]
+          }
+        ],
+        "retrieved_at": "2026-12-21T20:36:00Z",
+        "schema_version": 1,
+        "source": "gdelt_doc_2_0",
+        "source_links": [
+          {
+            "label": "LIVE Ivan De Vadder sceptisch over slaagkansen van conclaaf :  Heel veel negatieve elementen",
+            "url": "https://www.vrt.be/vrtnws/nl/liveblog/ivan-de-vadder-sceptisch-over-slaagkansen-van-conclaaf-heel-ve~1796023339820/"
+          },
+          {
+            "label": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al",
+            "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/"
+          },
+          {
+            "label": "LIVE Pilootproject met 500 internationale militairen in Gaza gaat komende weken van start :  Grootste stap van afgelopen maanden",
+            "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-militairen-in-gaza-gaat-kom~1787143375321/"
+          },
+          {
+            "label": "Heb jij al een BOB - sleutelhanger ? Dit zijn 4 weetjes over de iconische gele sleutelhanger",
+            "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weetjes-over-de-bob-sleutel-en-de-alcoholcontroles/"
+          },
+          {
+            "label": "De Warmste Week roept Vlammetjessleutelhangers terug wegens verstikkingsgevaar",
+            "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/terugroepactie-vlammetjessleutelhangers/"
+          }
+        ],
+        "status": "available",
+        "ticker": "VRT",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      },
+      "packet_version": 1,
+      "policy_context": {
+        "caveats": [
+          "Policy context is a reporter check, not evidence of motive, conflict, or wrongdoing.",
+          "Congress.gov API list endpoints are filtered locally against issuer/policy terms; verify relevant bills or hearings before publication."
+        ],
+        "committee_issuer_overlap_status": {
+          "caveat": "Use as a lead-generation check only; do not describe this as a conflict without reporting.",
+          "confidence": 0.2,
+          "matched_bill_count": 0,
+          "matched_committee_count": 0,
+          "matched_hearing_count": 0,
+          "matched_terms": [],
+          "status": "no_overlap_found",
+          "summary": "No committee/policy overlap was found in this automated pass."
+        },
+        "committee_jurisdiction_context": {
+          "committees_checked": [],
+          "confidence": 0.0,
+          "matched_committees": [],
+          "reason": "committee_context_unavailable",
+          "source_url": "https://www.congress.gov/committees",
+          "status": "unavailable"
+        },
+        "congressgov_bills": {
+          "items": [],
+          "public_search_url": "https://www.congress.gov/search?q=vrt+OR+vertiv+OR+holdings",
+          "query_payload": {
+            "congresses": [
+              119,
+              118
+            ],
+            "limit": 50,
+            "terms": [
+              "vrt",
+              "vertiv",
+              "holdings"
+            ]
+          },
+          "reason": "no_matching_recent_bills",
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "source_url": "https://api.congress.gov/",
+          "status": "unavailable"
+        },
+        "congressgov_hearings": {
+          "items": [],
+          "public_search_url": "https://www.congress.gov/search?q=vrt+OR+vertiv+OR+holdings",
+          "query_payload": {
+            "chambers": [
+              "house",
+              "senate"
+            ],
+            "congresses": [
+              119,
+              118
+            ],
+            "limit": 50,
+            "terms": [
+              "vrt",
+              "vertiv",
+              "holdings"
+            ]
+          },
+          "reason": "no_matching_recent_hearings",
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "source_url": "https://api.congress.gov/",
+          "status": "unavailable"
+        },
+        "issuer_policy_terms": [
+          {
+            "confidence": 0.65,
+            "source": "ticker",
+            "term": "vrt"
+          },
+          {
+            "confidence": 0.6,
+            "source": "issuer_name",
+            "term": "vertiv"
+          },
+          {
+            "confidence": 0.6,
+            "source": "issuer_name",
+            "term": "holdings"
+          }
+        ],
+        "reporter_flags": {
+          "committee_policy_overlap_check_needed": false,
+          "congressgov_bills_found": false,
+          "congressgov_hearings_found": false
+        },
+        "retrieved_at": "2026-12-21T20:36:00Z",
+        "source": "official",
+        "source_links": [
+          {
+            "label": "Congress.gov API",
+            "url": "https://api.congress.gov/"
+          },
+          {
+            "label": "Congress.gov committees",
+            "url": "https://www.congress.gov/committees"
+          },
+          {
+            "label": "Congress.gov search",
+            "url": "https://www.congress.gov/search"
+          }
+        ],
+        "status": "unavailable"
+      },
+      "reporter_checks": [
+        "Verify who directed the trade and whether the account is adviser-managed.",
+        "Compare transaction timing with company news, hearings, legislation, federal awards, and lobbying records.",
+        "Treat committee/company overlap as context to verify, not proof of motive."
+      ],
+      "source_links": [
+        {
+          "label": "Source disclosure PDF",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+        },
+        {
+          "label": "House Ethics PTR guidance",
+          "url": "https://ethics.house.gov/periodic-transaction-report-calculator/"
+        },
+        {
+          "label": "USAspending API docs",
+          "url": "https://api.usaspending.gov/docs/"
+        },
+        {
+          "label": "Senate LDA downloadable data",
+          "url": "https://www.senate.gov/legislative/Public_Disclosure/database_download.htm"
+        },
+        {
+          "label": "SEC EDGAR APIs",
+          "url": "https://www.sec.gov/edgar/sec-api-documentation"
+        }
+      ],
+      "status": "source_only",
+      "transaction": {
+        "action": "Purchase",
+        "amount_range": "$1,001 - $15,000",
+        "disclosure_lag_days": 7,
+        "estimated_max": 15000,
+        "estimated_min": 1001,
+        "filed_after_due_date": false,
+        "filing_date": "12/18/2026",
+        "notification_date": "12/11/2026",
+        "owner": "SP",
+        "page": 4,
+        "source_pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+        "source_quote": "P 12/11/2026 $1,001 - $15,000",
+        "stock_act_due_date": "2027-01-10",
+        "transaction_date": "12/11/2026"
+      },
+      "transaction_id": "5db8bb6ddc4df00d"
+    },
+    "packet_version": 1,
+    "schema_version": "1",
+    "source_links": [
+      {
+        "label": "Source disclosure PDF",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "label": "House Ethics PTR guidance",
+        "url": "https://ethics.house.gov/periodic-transaction-report-calculator/"
+      },
+      {
+        "label": "USAspending API docs",
+        "url": "https://api.usaspending.gov/docs/"
+      },
+      {
+        "label": "Senate LDA downloadable data",
+        "url": "https://www.senate.gov/legislative/Public_Disclosure/database_download.htm"
+      },
+      {
+        "label": "SEC EDGAR APIs",
+        "url": "https://www.sec.gov/edgar/sec-api-documentation"
+      }
+    ],
+    "status": "source_only",
+    "ticker": "VRT",
+    "transaction_id": "5db8bb6ddc4df00d"
+  },
+  "evidence_context": {
+    "caveats": [
+      "Evidence context is a reporter check, not evidence of motive or improper trading.",
+      "Company-to-government entity matching is conservative and should be verified before publication."
+    ],
+    "lda_context": {
+      "public_search_url": "https://lda.senate.gov/filings/public/filing/search/?client_name=Vertiv+Holdings%2C+LLC+Class+A+Common+Stock",
+      "query_payload": {
+        "client_name": "Vertiv Holdings, LLC Class A Common Stock",
+        "page_size": 5
+      },
+      "reason": "provider_error: HTTPSConnectionPool(host='lda.senate.gov', port=443): Max retries exceeded with url: /api/v1/filings/?client_name=Vertiv+Holdings%2C+LLC+Class+A+Common+Stock&page_size=5 (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fad425a1f00>: Failed to resolve 'lda.senate.gov' ([Errno -2] Name or service not known)\"))",
+      "records": [],
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "source_url": "https://lda.senate.gov/api/",
+      "status": "unavailable"
+    },
+    "member_committee_context": {
+      "committees": [],
+      "confidence": 0.85,
+      "member": {
+        "bioguide_id": "N000189",
+        "district": "4",
+        "match_method": "name_state_district",
+        "name": "Dan Newhouse",
+        "state": "WA"
+      },
+      "source_url": "https://github.com/unitedstates/congress-legislators",
+      "status": "available"
+    },
+    "reporter_flags": {
+      "committee_context_available": false,
+      "committee_overlap_check_needed": false,
+      "federal_awards_found": false,
+      "lobbying_records_found": false
+    },
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "sec_issuer_identity": {
+      "cik": "0001674101",
+      "confidence": 1.0,
+      "match_method": "ticker_exact",
+      "sec_title": "Vertiv Holdings Co",
+      "source_url": "https://www.sec.gov/files/company_tickers.json",
+      "status": "available",
+      "ticker": "VRT"
+    },
+    "source": "official",
+    "source_links": [
+      {
+        "label": "SEC EDGAR APIs",
+        "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+      },
+      {
+        "label": "SEC company tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json"
+      },
+      {
+        "label": "USAspending API docs",
+        "url": "https://api.usaspending.gov/docs/"
+      },
+      {
+        "label": "LDA.gov API",
+        "url": "https://lda.senate.gov/api/"
+      },
+      {
+        "label": "unitedstates/congress-legislators",
+        "url": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "status": "partial",
+    "usaspending_context": {
+      "awards": [],
+      "query_payload": {
+        "search_text": "Vertiv Holdings, LLC Class A Common Stock"
+      },
+      "reason": "no_recipient_candidates",
+      "recipient_candidates": [],
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "selected_recipient": null,
+      "source_url": "https://api.usaspending.gov/docs/",
+      "status": "unavailable"
+    }
+  },
+  "filing": {
+    "action_counts": {
+      "Purchase": 19,
+      "S (partial)": 4,
+      "Sale": 4
+    },
+    "action_counts_json": "{\"Purchase\": 19, \"S (partial)\": 4, \"Sale\": 4}",
+    "disclosure_lag_days": 7,
+    "district": "WA04",
+    "estimated_max_total": 405000,
+    "estimated_min_total": 27027,
+    "filing_date": "12/18/2026",
+    "filing_id": "20038037",
+    "filing_type": "P",
+    "ingested_at": "2026-12-21T20:36:00Z",
+    "member_name": "Hon. Dan Newhouse",
+    "pdf_sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+    "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+    "possible_late": false,
+    "schema_version": "1",
+    "source": "house_disclosure_pdf",
+    "state": "WA",
+    "tickers": [
+      "ACN",
+      "AEIS",
+      "AMD",
+      "ALB",
+      "AEE",
+      "AXP",
+      "AAPL",
+      "AMAT",
+      "ADSK",
+      "BKR",
+      "BKNG",
+      "AVGO",
+      "CAT",
+      "CEG",
+      "DHR",
+      "DECK",
+      "DELL",
+      "ETN",
+      "EVRG",
+      "GEV",
+      "MPC",
+      "NKE",
+      "NVDA",
+      "PANW",
+      "QCOM",
+      "VRT",
+      "VMRK"
+    ],
+    "tickers_json": "[\"ACN\", \"AEIS\", \"AMD\", \"ALB\", \"AEE\", \"AXP\", \"AAPL\", \"AMAT\", \"ADSK\", \"BKR\", \"BKNG\", \"AVGO\", \"CAT\", \"CEG\", \"DHR\", \"DECK\", \"DELL\", \"ETN\", \"EVRG\", \"GEV\", \"MPC\", \"NKE\", \"NVDA\", \"PANW\", \"QCOM\", \"VRT\", \"VMRK\"]",
+    "transaction_count": 27,
+    "transaction_date_max": "2026-12-11",
+    "transaction_date_min": "2026-12-11"
+  },
+  "insight_candidate": {
+    "action": "Purchase",
+    "action_type": "purchase",
+    "amount_range": "$1,001 - $15,000",
+    "article_starter": {
+      "caveat": "The disclosure does not establish why the transaction occurred, whether the member directed it, or whether any nonpublic information was involved.",
+      "dek": "The disclosure includes a reported purchase; no high-signal evidence flags were found.",
+      "evidence_context": "No high-signal federal or committee context was found in this automated pass.",
+      "headline_candidate": "Hon. Dan Newhouse's VRT purchase",
+      "lede": "Hon. Dan Newhouse reported a purchase of Vertiv Holdings, LLC (VRT) through SP on Dec 11, 2026, according to a periodic transaction report filed Dec 18, 2026.",
+      "market_context": "Market movement is unavailable for this transaction.",
+      "news_context": "5 related company/news links were found around the trade and filing window.",
+      "nut_graf": "The transaction was reported in the $1,001 - $15,000 range. PTR dollar values are ranges, so the filing does not show an exact purchase or sale amount.",
+      "reporter_checks": [
+        "Confirm the trade details against the source disclosure PDF.",
+        "Ask the member's office whether the transaction was directed by the member, spouse, adviser, or blind trust.",
+        "Review the news/event links and verify which items are directly about the issuer and time window.",
+        "Check whether the issuer had legislation, contracts, enforcement issues, or lobbying before committees relevant to the member.",
+        "Do not state motive, profit, or misuse of nonpublic information without independent reporting."
+      ],
+      "status": "reporter_draft_not_publication_ready"
+    },
+    "asset_type": "ptr_insight_candidate",
+    "dek": "The disclosure includes a reported purchase; no high-signal evidence flags were found.",
+    "disclosure_lag_days": 7.0,
+    "district": "WA04",
+    "evidence_flags": {
+      "committee_context_available": false,
+      "committee_overlap_check_needed": false,
+      "committee_policy_overlap_check_needed": false,
+      "congressgov_bills_found": false,
+      "congressgov_hearings_found": false,
+      "federal_awards_found": false,
+      "lobbying_records_found": false
+    },
+    "filing_date": "12/18/2026",
+    "filing_id": "20038037",
+    "grounded_summary": "Hon. Dan Newhouse reported a purchase of Vertiv Holdings, LLC (VRT) through SP on Dec 11, 2026, according to a periodic transaction report filed Dec 18, 2026. The transaction was reported in the $1,001 - $15,000 range. PTR dollar values are ranges, so the filing does not show an exact purchase or sale amount. Market movement is unavailable for this transaction. No high-signal federal or committee context was found in this automated pass. 5 related company/news links were found around the trade and filing window. The disclosure does not establish why the transaction occurred, whether the member directed it, or whether any nonpublic information was involved.",
+    "headline": "Hon. Dan Newhouse's VRT purchase",
+    "issuer_name": "Vertiv Holdings, LLC",
+    "market_context": {
+      "filing_date_close": null,
+      "filing_date_price_date": null,
+      "latest_close": null,
+      "latest_price_date": null,
+      "percent_change_trade_to_filing": null,
+      "percent_change_trade_to_latest": null,
+      "publication_license_status": "confirmed",
+      "publication_ready": false,
+      "source": "finazon_us_stocks_essential",
+      "status": "unavailable",
+      "trade_date_close": null,
+      "trade_date_price_date": null
+    },
+    "member_name": "Hon. Dan Newhouse",
+    "news_context": {
+      "provider": "gdelt_doc_2_0",
+      "query": "(\"Vertiv Holdings LLC\" OR VRT)",
+      "result_count": 5,
+      "results": [
+        {
+          "domain": "vrt.be",
+          "language": "Dutch",
+          "matched_terms": [
+            "VRT"
+          ],
+          "published_at": "20261204T110000Z",
+          "relevance_label": "low",
+          "relevance_score": 24,
+          "source_country": "Belgium",
+          "source_type": "general_news_or_web",
+          "title": "LIVE Ivan De Vadder sceptisch over slaagkansen van conclaaf :  Heel veel negatieve elementen",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/ivan-de-vadder-sceptisch-over-slaagkansen-van-conclaaf-heel-ve~1796023339820/",
+          "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+          "why_ranked": [
+            "ticker appears as a distinct term",
+            "published within a week of reported trade date"
+          ]
+        },
+        {
+          "domain": "vrt.be",
+          "language": "Dutch",
+          "matched_terms": [
+            "VRT"
+          ],
+          "published_at": "20261204T110000Z",
+          "relevance_label": "low",
+          "relevance_score": 24,
+          "source_country": "Belgium",
+          "source_type": "general_news_or_web",
+          "title": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/",
+          "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+          "why_ranked": [
+            "ticker appears as a distinct term",
+            "published within a week of reported trade date"
+          ]
+        },
+        {
+          "domain": "vrt.be",
+          "language": "Dutch",
+          "matched_terms": [
+            "VRT"
+          ],
+          "published_at": "20261204T110000Z",
+          "relevance_label": "low",
+          "relevance_score": 24,
+          "source_country": "Belgium",
+          "source_type": "general_news_or_web",
+          "title": "LIVE Pilootproject met 500 internationale militairen in Gaza gaat komende weken van start :  Grootste stap van afgelopen maanden",
+          "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-militairen-in-gaza-gaat-kom~1787143375321/",
+          "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+          "why_ranked": [
+            "ticker appears as a distinct term",
+            "published within a week of reported trade date"
+          ]
+        },
+        {
+          "domain": "vrt.be",
+          "language": "Dutch",
+          "matched_terms": [
+            "VRT"
+          ],
+          "published_at": "20261204T110000Z",
+          "relevance_label": "low",
+          "relevance_score": 24,
+          "source_country": "Belgium",
+          "source_type": "general_news_or_web",
+          "title": "Heb jij al een BOB - sleutelhanger ? Dit zijn 4 weetjes over de iconische gele sleutelhanger",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weetjes-over-de-bob-sleutel-en-de-alcoholcontroles/",
+          "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+          "why_ranked": [
+            "ticker appears as a distinct term",
+            "published within a week of reported trade date"
+          ]
+        },
+        {
+          "domain": "vrt.be",
+          "language": "Dutch",
+          "matched_terms": [
+            "VRT"
+          ],
+          "published_at": "20261201T013000Z",
+          "relevance_label": "low",
+          "relevance_score": 20,
+          "source_country": "Belgium",
+          "source_type": "general_news_or_web",
+          "title": "De Warmste Week roept Vlammetjessleutelhangers terug wegens verstikkingsgevaar",
+          "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/terugroepactie-vlammetjessleutelhangers/",
+          "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+          "why_ranked": [
+            "ticker appears as a distinct term",
+            "published within three weeks of reported trade date"
+          ]
+        }
+      ],
+      "status": "available",
+      "window": {
+        "end_date": "2027-02-01",
+        "start_date": "2026-11-27"
+      }
+    },
+    "owner": "SP",
+    "reporter_checks": [
+      "Confirm the trade details against the source disclosure PDF.",
+      "Ask the member's office whether the transaction was directed by the member, spouse, adviser, or blind trust.",
+      "Review the news/event links and verify which items are directly about the issuer and time window.",
+      "Check whether the issuer had legislation, contracts, enforcement issues, or lobbying before committees relevant to the member.",
+      "Do not state motive, profit, or misuse of nonpublic information without independent reporting."
+    ],
+    "schema_version": 1,
+    "score": 2,
+    "score_reasons": [
+      "news/event context links are available",
+      "linked company/news context is available"
+    ],
+    "slug": "hon-dan-newhouse-vrt-purchase-12-11-2026-5db8bb6ddc4df00d",
+    "source_links": [
+      {
+        "label": "Source disclosure PDF",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "label": "SEC EDGAR APIs",
+        "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+      },
+      {
+        "label": "SEC company tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json"
+      },
+      {
+        "label": "USAspending API docs",
+        "url": "https://api.usaspending.gov/docs/"
+      },
+      {
+        "label": "LDA.gov API",
+        "url": "https://lda.senate.gov/api/"
+      },
+      {
+        "label": "unitedstates/congress-legislators",
+        "url": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "label": "Policy/context: Congress.gov API",
+        "url": "https://api.congress.gov/"
+      },
+      {
+        "label": "Policy/context: Congress.gov committees",
+        "url": "https://www.congress.gov/committees"
+      },
+      {
+        "label": "Policy/context: Congress.gov search",
+        "url": "https://www.congress.gov/search"
+      },
+      {
+        "label": "News/context: LIVE Ivan De Vadder sceptisch over slaagkansen van conclaaf :  Heel veel negatieve elementen",
+        "url": "https://www.vrt.be/vrtnws/nl/liveblog/ivan-de-vadder-sceptisch-over-slaagkansen-van-conclaaf-heel-ve~1796023339820/"
+      },
+      {
+        "label": "News/context: Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/"
+      },
+      {
+        "label": "News/context: LIVE Pilootproject met 500 internationale militairen in Gaza gaat komende weken van start :  Grootste stap van afgelopen maanden",
+        "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-militairen-in-gaza-gaat-kom~1787143375321/"
+      },
+      {
+        "label": "News/context: Heb jij al een BOB - sleutelhanger ? Dit zijn 4 weetjes over de iconische gele sleutelhanger",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weetjes-over-de-bob-sleutel-en-de-alcoholcontroles/"
+      },
+      {
+        "label": "News/context: De Warmste Week roept Vlammetjessleutelhangers terug wegens verstikkingsgevaar",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/terugroepactie-vlammetjessleutelhangers/"
+      }
+    ],
+    "state": "WA",
+    "status": "low_priority",
+    "ticker": "VRT",
+    "trade_date": "12/11/2026",
+    "transaction_id": "5db8bb6ddc4df00d"
+  },
+  "market_context": {
+    "adjusted_price_mode": "adjust=all",
+    "benchmark_symbol": "SPY",
+    "chart": {
+      "markers": [],
+      "series": []
+    },
+    "publication_license_status": "confirmed",
+    "publication_ready": false,
+    "reason": "provider_error: Finazon request failed for VRT: status=429",
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "source": "finazon_us_stocks_essential",
+    "status": "unavailable",
+    "ticker": "VRT"
+  },
+  "news_context": {
+    "filtered_out_count": 18,
+    "issuer_name": "Vertiv Holdings, LLC Class A Common Stock",
+    "min_relevance_score": 20,
+    "provider": "gdelt_doc_2_0",
+    "public_search_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Vertiv+Holdings+LLC%22+OR+VRT%29&mode=artlist&format=json&startdatetime=20261127000000&enddatetime=20270201235959&maxrecords=25&sort=DateDesc",
+    "query": "(\"Vertiv Holdings LLC\" OR VRT)",
+    "raw_result_count": 25,
+    "reporter_note": "Returned links are context for reporter review only. They do not establish motive, causation, wrongdoing, or use of nonpublic information.",
+    "result_count": 5,
+    "results": [
+      {
+        "domain": "vrt.be",
+        "language": "Dutch",
+        "matched_terms": [
+          "VRT"
+        ],
+        "published_at": "20261204T110000Z",
+        "relevance_label": "low",
+        "relevance_score": 24,
+        "source_country": "Belgium",
+        "source_type": "general_news_or_web",
+        "title": "LIVE Ivan De Vadder sceptisch over slaagkansen van conclaaf :  Heel veel negatieve elementen",
+        "url": "https://www.vrt.be/vrtnws/nl/liveblog/ivan-de-vadder-sceptisch-over-slaagkansen-van-conclaaf-heel-ve~1796023339820/",
+        "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+        "why_ranked": [
+          "ticker appears as a distinct term",
+          "published within a week of reported trade date"
+        ]
+      },
+      {
+        "domain": "vrt.be",
+        "language": "Dutch",
+        "matched_terms": [
+          "VRT"
+        ],
+        "published_at": "20261204T110000Z",
+        "relevance_label": "low",
+        "relevance_score": 24,
+        "source_country": "Belgium",
+        "source_type": "general_news_or_web",
+        "title": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/",
+        "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+        "why_ranked": [
+          "ticker appears as a distinct term",
+          "published within a week of reported trade date"
+        ]
+      },
+      {
+        "domain": "vrt.be",
+        "language": "Dutch",
+        "matched_terms": [
+          "VRT"
+        ],
+        "published_at": "20261204T110000Z",
+        "relevance_label": "low",
+        "relevance_score": 24,
+        "source_country": "Belgium",
+        "source_type": "general_news_or_web",
+        "title": "LIVE Pilootproject met 500 internationale militairen in Gaza gaat komende weken van start :  Grootste stap van afgelopen maanden",
+        "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-militairen-in-gaza-gaat-kom~1787143375321/",
+        "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+        "why_ranked": [
+          "ticker appears as a distinct term",
+          "published within a week of reported trade date"
+        ]
+      },
+      {
+        "domain": "vrt.be",
+        "language": "Dutch",
+        "matched_terms": [
+          "VRT"
+        ],
+        "published_at": "20261204T110000Z",
+        "relevance_label": "low",
+        "relevance_score": 24,
+        "source_country": "Belgium",
+        "source_type": "general_news_or_web",
+        "title": "Heb jij al een BOB - sleutelhanger ? Dit zijn 4 weetjes over de iconische gele sleutelhanger",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weetjes-over-de-bob-sleutel-en-de-alcoholcontroles/",
+        "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+        "why_ranked": [
+          "ticker appears as a distinct term",
+          "published within a week of reported trade date"
+        ]
+      },
+      {
+        "domain": "vrt.be",
+        "language": "Dutch",
+        "matched_terms": [
+          "VRT"
+        ],
+        "published_at": "20261201T013000Z",
+        "relevance_label": "low",
+        "relevance_score": 20,
+        "source_country": "Belgium",
+        "source_type": "general_news_or_web",
+        "title": "De Warmste Week roept Vlammetjessleutelhangers terug wegens verstikkingsgevaar",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/terugroepactie-vlammetjessleutelhangers/",
+        "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+        "why_ranked": [
+          "ticker appears as a distinct term",
+          "published within three weeks of reported trade date"
+        ]
+      }
+    ],
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "schema_version": 1,
+    "source": "gdelt_doc_2_0",
+    "source_links": [
+      {
+        "label": "LIVE Ivan De Vadder sceptisch over slaagkansen van conclaaf :  Heel veel negatieve elementen",
+        "url": "https://www.vrt.be/vrtnws/nl/liveblog/ivan-de-vadder-sceptisch-over-slaagkansen-van-conclaaf-heel-ve~1796023339820/"
+      },
+      {
+        "label": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/"
+      },
+      {
+        "label": "LIVE Pilootproject met 500 internationale militairen in Gaza gaat komende weken van start :  Grootste stap van afgelopen maanden",
+        "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-militairen-in-gaza-gaat-kom~1787143375321/"
+      },
+      {
+        "label": "Heb jij al een BOB - sleutelhanger ? Dit zijn 4 weetjes over de iconische gele sleutelhanger",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/weetjes-over-de-bob-sleutel-en-de-alcoholcontroles/"
+      },
+      {
+        "label": "De Warmste Week roept Vlammetjessleutelhangers terug wegens verstikkingsgevaar",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/terugroepactie-vlammetjessleutelhangers/"
+      }
+    ],
+    "status": "available",
+    "ticker": "VRT",
+    "window": {
+      "end_date": "2027-02-01",
+      "start_date": "2026-11-27"
+    }
+  },
+  "policy_context": {
+    "caveats": [
+      "Policy context is a reporter check, not evidence of motive, conflict, or wrongdoing.",
+      "Congress.gov API list endpoints are filtered locally against issuer/policy terms; verify relevant bills or hearings before publication."
+    ],
+    "committee_issuer_overlap_status": {
+      "caveat": "Use as a lead-generation check only; do not describe this as a conflict without reporting.",
+      "confidence": 0.2,
+      "matched_bill_count": 0,
+      "matched_committee_count": 0,
+      "matched_hearing_count": 0,
+      "matched_terms": [],
+      "status": "no_overlap_found",
+      "summary": "No committee/policy overlap was found in this automated pass."
+    },
+    "committee_jurisdiction_context": {
+      "committees_checked": [],
+      "confidence": 0.0,
+      "matched_committees": [],
+      "reason": "committee_context_unavailable",
+      "source_url": "https://www.congress.gov/committees",
+      "status": "unavailable"
+    },
+    "congressgov_bills": {
+      "items": [],
+      "public_search_url": "https://www.congress.gov/search?q=vrt+OR+vertiv+OR+holdings",
+      "query_payload": {
+        "congresses": [
+          119,
+          118
+        ],
+        "limit": 50,
+        "terms": [
+          "vrt",
+          "vertiv",
+          "holdings"
+        ]
+      },
+      "reason": "no_matching_recent_bills",
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "source_url": "https://api.congress.gov/",
+      "status": "unavailable"
+    },
+    "congressgov_hearings": {
+      "items": [],
+      "public_search_url": "https://www.congress.gov/search?q=vrt+OR+vertiv+OR+holdings",
+      "query_payload": {
+        "chambers": [
+          "house",
+          "senate"
+        ],
+        "congresses": [
+          119,
+          118
+        ],
+        "limit": 50,
+        "terms": [
+          "vrt",
+          "vertiv",
+          "holdings"
+        ]
+      },
+      "reason": "no_matching_recent_hearings",
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "source_url": "https://api.congress.gov/",
+      "status": "unavailable"
+    },
+    "issuer_policy_terms": [
+      {
+        "confidence": 0.65,
+        "source": "ticker",
+        "term": "vrt"
+      },
+      {
+        "confidence": 0.6,
+        "source": "issuer_name",
+        "term": "vertiv"
+      },
+      {
+        "confidence": 0.6,
+        "source": "issuer_name",
+        "term": "holdings"
+      }
+    ],
+    "reporter_flags": {
+      "committee_policy_overlap_check_needed": false,
+      "congressgov_bills_found": false,
+      "congressgov_hearings_found": false
+    },
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "source": "official",
+    "source_links": [
+      {
+        "label": "Congress.gov API",
+        "url": "https://api.congress.gov/"
+      },
+      {
+        "label": "Congress.gov committees",
+        "url": "https://www.congress.gov/committees"
+      },
+      {
+        "label": "Congress.gov search",
+        "url": "https://www.congress.gov/search"
+      }
+    ],
+    "status": "unavailable"
+  },
+  "public_metadata": {
+    "bundle": "ptr_public_v2",
+    "cache_ttl_seconds": 900,
+    "data_version": "20261221T210016Z",
+    "environment": "testing",
+    "generated_at": "2026-12-21T21:01:48Z",
+    "project": "ptr",
+    "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade/5d/b8/5db8bb6ddc4df00d.json",
+    "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
+    "schema_version": 1,
+    "stale_after": "2026-12-21T21:16:48Z"
+  },
+  "public_urls": {
+    "filing": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/filing/20/03/20038037.json",
+    "manifest": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/manifest.json",
+    "self": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade/5d/b8/5db8bb6ddc4df00d.json"
+  },
+  "transaction": {
+    "action": "Purchase",
+    "amount_range": "$1,001 - $15,000",
+    "disclosure_lag_days": 7,
+    "district": "WA04",
+    "estimated_max": 15000,
+    "estimated_min": 1001,
+    "filed_after_due_date": false,
+    "filing_date": "12/18/2026",
+    "filing_id": "20038037",
+    "filing_type": "P",
+    "ingested_at": "2026-12-21T20:36:00Z",
+    "issuer_name": "Vertiv Holdings, LLC Class A Common Stock",
+    "member_name": "Hon. Dan Newhouse",
+    "notification_date": "12/11/2026",
+    "owner": "SP",
+    "page": 4,
+    "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+    "schema_version": "1",
+    "source": "house_disclosure_pdf",
+    "source_quote": "P 12/11/2026 $1,001 - $15,000",
+    "state": "WA",
+    "stock_act_due_date": "2027-01-10",
+    "ticker": "VRT",
+    "transaction_date": "12/11/2026",
+    "transaction_id": "5db8bb6ddc4df00d"
+  }
+}

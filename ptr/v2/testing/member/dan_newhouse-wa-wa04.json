@@ -1,0 +1,1041 @@
+{
+  "member": {
+    "action_breakdown": {
+      "buy": 19,
+      "sell": 8
+    },
+    "asset_type": "ptr_member_profile",
+    "campaign_url": "",
+    "caveats": [
+      "PTR values are ranges, so volume is estimated from reported ranges.",
+      "Market movement is context only and does not establish motive, profit, wrongdoing, or use of nonpublic information.",
+      "Roster metadata is optional and should be verified before publication."
+    ],
+    "chamber": "House",
+    "display_name": "Hon. Dan Newhouse",
+    "district": "WA04",
+    "facebook": "",
+    "member_id": "dan_newhouse-wa-wa04",
+    "member_name": "Hon. Dan Newhouse",
+    "metadata_source": "",
+    "monthly_activity": [
+      {
+        "buy": 19,
+        "estimated_max": 405000.0,
+        "label": "Dec 2026",
+        "month": "2026-12",
+        "other": 0,
+        "sell": 8,
+        "trades": 27
+      }
+    ],
+    "news_context": [
+      {
+        "issuer": "Advanced Micro Devices, Inc.",
+        "query": "(\"Advanced Micro Devices Inc\" OR AMD)",
+        "result_count": 2,
+        "results": [
+          {
+            "domain": "eteknix.com",
+            "language": "English",
+            "matched_terms": [
+              "AMD"
+            ],
+            "published_at": "20261213T164500Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "ASRock Adds BIOS Support for 13 New AMD Ryzen 8000G Processors",
+            "url": "https://www.eteknix.com/asrock-adds-bios-support-for-13-new-amd-ryzen-8000g-processors/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "fool.com",
+            "language": "English",
+            "matched_terms": [
+              "AMD"
+            ],
+            "published_at": "20261210T150000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "AMD , Broadcom , or Nvidia : Which AI Chip Stock Is the Best Buy for 2027 ?",
+            "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          }
+        ],
+        "ticker": "AMD",
+        "traded_date": "12/11/2026",
+        "transaction_id": "b44282e197abf5eb",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      },
+      {
+        "issuer": "Apple Inc. - Common Stock",
+        "query": "(\"Apple Inc\" OR AAPL)",
+        "result_count": 5,
+        "results": [
+          {
+            "domain": "kxly920.com",
+            "language": "English",
+            "matched_terms": [
+              "apple"
+            ],
+            "published_at": "20261217T100000Z",
+            "relevance_label": "low",
+            "relevance_score": 22,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "Apple agrees to $250 million settlement over Siri features on some iPhones",
+            "url": "https://kxly920.com/2026/12/16/apple-agrees-to-250-million-settlement-over-siri-features-on-some-iphones/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "fool.com",
+            "language": "English",
+            "matched_terms": [
+              "apple"
+            ],
+            "published_at": "20261217T100000Z",
+            "relevance_label": "low",
+            "relevance_score": 22,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "Here What I Think of Apple Stock for 2027",
+            "url": "https://www.fool.com/investing/2026/12/17/here-s-what-i-think-of-apple-stock-for-2027/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "aol.com",
+            "language": "English",
+            "matched_terms": [
+              "apple"
+            ],
+            "published_at": "20261217T100000Z",
+            "relevance_label": "low",
+            "relevance_score": 22,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "Here What I Think of Apple Stock for 2027",
+            "url": "https://www.aol.com/articles/heres-think-apple-stock-2027-090102000.html",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "published within a week of reported trade date"
+            ]
+          }
+        ],
+        "ticker": "AAPL",
+        "traded_date": "12/11/2026",
+        "transaction_id": "84039ae10fffe440",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      },
+      {
+        "issuer": "Applied Materials, Inc. - Common Stock",
+        "query": "(\"Applied Materials Inc\" OR AMAT)",
+        "result_count": 1,
+        "results": [
+          {
+            "domain": "insidermonkey.com",
+            "language": "English",
+            "matched_terms": [
+              "AMAT",
+              "applied",
+              "materials"
+            ],
+            "published_at": "20261127T043000Z",
+            "relevance_label": "medium",
+            "relevance_score": 40,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "Why Summit Insights Downgraded Applied Materials ( AMAT ) After Record Results",
+            "url": "https://www.insidermonkey.com/news/why-summit-insights-downgraded-applied-materials-amat-after-record-results-1868740/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "ticker appears as a distinct term",
+              "published within three weeks of reported trade date"
+            ]
+          }
+        ],
+        "ticker": "AMAT",
+        "traded_date": "12/11/2026",
+        "transaction_id": "0c00d89cc54a4541",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      },
+      {
+        "issuer": "Dell Technologies Inc. Class C Common Stock",
+        "query": "(\"Dell Technologies Inc\" OR DELL)",
+        "result_count": 2,
+        "results": [
+          {
+            "domain": "fool.com",
+            "language": "English",
+            "matched_terms": [
+              "DELL",
+              "dell"
+            ],
+            "published_at": "20261217T100000Z",
+            "relevance_label": "low",
+            "relevance_score": 34,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "Dell Is Down 49 %. Is It a Buy for 2027 ?",
+            "url": "https://www.fool.com/investing/2026/12/17/dell-is-down-49-is-it-a-buy-for-2027/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "itbrief.co.nz",
+            "language": "English",
+            "matched_terms": [
+              "DELL",
+              "dell"
+            ],
+            "published_at": "20261209T234500Z",
+            "relevance_label": "low",
+            "relevance_score": 34,
+            "source_country": "New Zealand",
+            "source_type": "general_news_or_web",
+            "title": "Dell says AI governance & costs will shape adoption",
+            "url": "https://itbrief.co.nz/story/dell-says-ai-governance-costs-will-shape-adoption",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          }
+        ],
+        "ticker": "DELL",
+        "traded_date": "12/11/2026",
+        "transaction_id": "6cb11c88fbb935ef",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      },
+      {
+        "issuer": "NVIDIA Corporation - Common Stock",
+        "query": "(\"NVIDIA Corporation\" OR NVDA)",
+        "result_count": 5,
+        "results": [
+          {
+            "domain": "investorideas.com",
+            "language": "English",
+            "matched_terms": [
+              "NVDA",
+              "nvidia"
+            ],
+            "published_at": "20261210T150000Z",
+            "relevance_label": "medium",
+            "relevance_score": 42,
+            "source_country": "United States",
+            "source_type": "company_or_pr_source",
+            "title": "Huang Secret Hearing Today Could Save Nvidia ( Nasdaq : NVDA ) or Sink It",
+            "url": "https://www.investorideas.com/news/2026/technology/12101-huangs-secret-hearing-today-could-save-nvidia-nasdaq-nvda-or-sink-it.asp",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "ticker appears as a distinct term",
+              "company or PR source",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "aol.com",
+            "language": "English",
+            "matched_terms": [
+              "NVDA",
+              "nvidia"
+            ],
+            "published_at": "20261216T211500Z",
+            "relevance_label": "low",
+            "relevance_score": 34,
+            "source_country": "United States",
+            "source_type": "general_news_or_web",
+            "title": "Michael Burry Swapped His Last NVIDIA Puts for Long - Dated Calls . Today NVDA Stock Is Up 4 %, Even as Burry Warns of an  Extended Bear Market",
+            "url": "https://www.aol.com/articles/michael-burry-swapped-last-nvidia-204052000.html",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "investors.com",
+            "language": "English",
+            "matched_terms": [
+              "nvidia"
+            ],
+            "published_at": "20261216T211500Z",
+            "relevance_label": "low",
+            "relevance_score": 30,
+            "source_country": "United States",
+            "source_type": "company_or_pr_source",
+            "title": "Nvidia Stock : Turn Weakness Into Profit With This Spread Strategy",
+            "url": "https://www.investors.com:443/research/options/nvidia-stock/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "issuer-name tokens appear in headline, domain, or URL",
+              "company or PR source",
+              "published within a week of reported trade date"
+            ]
+          }
+        ],
+        "ticker": "NVDA",
+        "traded_date": "12/11/2026",
+        "transaction_id": "9b3561eca69362d7",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      },
+      {
+        "issuer": "Vertiv Holdings, LLC Class A Common Stock",
+        "query": "(\"Vertiv Holdings LLC\" OR VRT)",
+        "result_count": 5,
+        "results": [
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261204T110000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "LIVE Ivan De Vadder sceptisch over slaagkansen van conclaaf :  Heel veel negatieve elementen",
+            "url": "https://www.vrt.be/vrtnws/nl/liveblog/ivan-de-vadder-sceptisch-over-slaagkansen-van-conclaaf-heel-ve~1796023339820/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261204T110000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "Hoe hoorzitting over Nvidia - affaire ook in het Witte Huis zal nazinderen :  Het woord  impeachment  valt al",
+            "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/hoe-de-hoorzitting-met-nvidia-topman-jensen-huang-ook-in-het-wit/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          },
+          {
+            "domain": "vrt.be",
+            "language": "Dutch",
+            "matched_terms": [
+              "VRT"
+            ],
+            "published_at": "20261204T110000Z",
+            "relevance_label": "low",
+            "relevance_score": 24,
+            "source_country": "Belgium",
+            "source_type": "general_news_or_web",
+            "title": "LIVE Pilootproject met 500 internationale militairen in Gaza gaat komende weken van start :  Grootste stap van afgelopen maanden",
+            "url": "https://www.vrt.be/vrtnws/nl/liveblog/pilootproject-met-500-internationale-militairen-in-gaza-gaat-kom~1787143375321/",
+            "why_included": "Ranked from GDELT results for the issuer/ticker query inside the requested transaction-to-filing news window.",
+            "why_ranked": [
+              "ticker appears as a distinct term",
+              "published within a week of reported trade date"
+            ]
+          }
+        ],
+        "ticker": "VRT",
+        "traded_date": "12/11/2026",
+        "transaction_id": "5db8bb6ddc4df00d",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      }
+    ],
+    "official_url": "",
+    "owner_breakdown": {
+      "SP": 27
+    },
+    "party": "",
+    "photo_url": "",
+    "price_backdrops": [],
+    "price_movements": [],
+    "recent_trades": [
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Accenture plc Class A Ordinary Shares",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "ACN",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "c5ea95a5978fd554",
+        "type": "sell"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Advanced Energy Industries, Inc. - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "AEIS",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "92a15073fe5377bb",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Advanced Micro Devices, Inc.",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 2,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "AMD",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "b44282e197abf5eb",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Albemarle Corporation Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "ALB",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "496020c4c28d2413",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Ameren Corporation Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "AEE",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "2e1476056429d4bd",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "American Express Company Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "AXP",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "bd198b8262c567a1",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Apple Inc. - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 5,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "AAPL",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "84039ae10fffe440",
+        "type": "sell"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Applied Materials, Inc. - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 1,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "AMAT",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "0c00d89cc54a4541",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Autodesk, Inc. - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "ADSK",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "0d3595e4a4fac959",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Baker Hughes Company - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "BKR",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "19ffae9df937d7dc",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Booking Holdings Inc. - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "BKNG",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "18f2fd0401aade74",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Broadcom Inc. - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "AVGO",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "deca595160ec8103",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Caterpillar, Inc. Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "CAT",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "11e4b1dd1f6ca1b6",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Constellation Energy Corporation - Common Stock When-Issued",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "CEG",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "ef5c5c4e08cc8fd7",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Danaher Corporation Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "DHR",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "7ff5d4ab2b69bacf",
+        "type": "sell"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Deckers Outdoor Corporation",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "DECK",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "76ba65a0caf125e6",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Dell Technologies Inc. Class C Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 2,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "DELL",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "6cb11c88fbb935ef",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Eaton Corporation, PLC Ordinary Shares",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "ETN",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "ac76bd20ea5cd579",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Evergy, Inc.",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "EVRG",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "e2c5c0ec5b24f72b",
+        "type": "sell"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "GE Vernova Inc. Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "GEV",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "952a7c9298979433",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Marathon Petroleum Corporation Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "MPC",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "8fb61af27ae7a9fe",
+        "type": "sell"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Nike, Inc. Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "NKE",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "2c8b54f3635b19ee",
+        "type": "sell"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "NVIDIA Corporation - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 5,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "NVDA",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "9b3561eca69362d7",
+        "type": "buy"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "Palo Alto Networks, Inc.",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "PANW",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "abebff69715c5d09",
+        "type": "sell"
+      },
+      {
+        "estimated_max": 15000.0,
+        "estimated_min": 1001.0,
+        "filed_after_days": 7.0,
+        "filing_id": "20038037",
+        "issuer": "QUALCOMM Incorporated - Common Stock",
+        "latest_close": null,
+        "latest_price_date": null,
+        "news_result_count": 0,
+        "owner": "SP",
+        "published_date": "12/18/2026",
+        "return_trade_to_filing": null,
+        "return_trade_to_latest": null,
+        "size": "$1,001 - $15,000",
+        "ticker": "QCOM",
+        "trade_date_close": null,
+        "trade_price_date": null,
+        "traded_date": "12/11/2026",
+        "transaction_id": "d308e7a5d021e567",
+        "type": "buy"
+      }
+    ],
+    "related_insights": [],
+    "schema_version": 1,
+    "state": "WA",
+    "stats": {
+      "estimated_max_volume": 405000.0,
+      "estimated_min_volume": 27027.0,
+      "filings": 1,
+      "flagged_trades": 0,
+      "issuers": 27,
+      "last_traded": "12/11/2026",
+      "market_context_available": 0,
+      "news_context_available": 6,
+      "tickers": 27,
+      "trades": 27
+    },
+    "top_issuers": [
+      {
+        "count": 1,
+        "issuer": "Accenture plc Class A Ordinary Shares"
+      },
+      {
+        "count": 1,
+        "issuer": "Advanced Energy Industries, Inc. - Common Stock"
+      },
+      {
+        "count": 1,
+        "issuer": "Advanced Micro Devices, Inc."
+      },
+      {
+        "count": 1,
+        "issuer": "Albemarle Corporation Common Stock"
+      },
+      {
+        "count": 1,
+        "issuer": "Ameren Corporation Common Stock"
+      },
+      {
+        "count": 1,
+        "issuer": "American Express Company Common Stock"
+      },
+      {
+        "count": 1,
+        "issuer": "Apple Inc. - Common Stock"
+      },
+      {
+        "count": 1,
+        "issuer": "Applied Materials, Inc. - Common Stock"
+      }
+    ],
+    "top_tickers": [
+      {
+        "count": 1,
+        "ticker": "ACN"
+      },
+      {
+        "count": 1,
+        "ticker": "AEIS"
+      },
+      {
+        "count": 1,
+        "ticker": "AMD"
+      },
+      {
+        "count": 1,
+        "ticker": "ALB"
+      },
+      {
+        "count": 1,
+        "ticker": "AEE"
+      },
+      {
+        "count": 1,
+        "ticker": "AXP"
+      },
+      {
+        "count": 1,
+        "ticker": "AAPL"
+      },
+      {
+        "count": 1,
+        "ticker": "AMAT"
+      }
+    ],
+    "trade_activity_by_date": [
+      {
+        "buy": 19,
+        "estimated_max": 405000.0,
+        "estimated_min": 27027.0,
+        "other": 0,
+        "sell": 8,
+        "traded_date": "2026-12-11",
+        "trades": 27
+      }
+    ],
+    "twitter": "",
+    "youtube": ""
+  },
+  "public_metadata": {
+    "bundle": "ptr_public_v2",
+    "cache_ttl_seconds": 900,
+    "data_version": "20261221T210016Z",
+    "environment": "testing",
+    "generated_at": "2026-12-21T21:01:48Z",
+    "project": "ptr",
+    "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/member/dan_newhouse-wa-wa04.json",
+    "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
+    "schema_version": 1,
+    "stale_after": "2026-12-21T21:16:48Z"
+  }
+}

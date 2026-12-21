@@ -1,23 +1,205 @@
 {
   "issuers": [
     {
-      "issuer_name": "Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051",
+      "issuer_name": "Apple Inc. - Common Stock",
       "member_count": 1,
-      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/GS.json",
-      "ticker": "GS",
-      "trade_count": 3
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/AAPL.json",
+      "ticker": "AAPL",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Accenture plc Class A Ordinary Shares",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/ACN.json",
+      "ticker": "ACN",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Autodesk, Inc. - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/ADSK.json",
+      "ticker": "ADSK",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Ameren Corporation Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/AEE.json",
+      "ticker": "AEE",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Advanced Energy Industries, Inc. - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/AEIS.json",
+      "ticker": "AEIS",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Albemarle Corporation Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/ALB.json",
+      "ticker": "ALB",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Applied Materials, Inc. - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/AMAT.json",
+      "ticker": "AMAT",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Advanced Micro Devices, Inc.",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/AMD.json",
+      "ticker": "AMD",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Broadcom Inc. - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/AVGO.json",
+      "ticker": "AVGO",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "American Express Company Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/AXP.json",
+      "ticker": "AXP",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Booking Holdings Inc. - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/BKNG.json",
+      "ticker": "BKNG",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Baker Hughes Company - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/BKR.json",
+      "ticker": "BKR",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Caterpillar, Inc. Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/CAT.json",
+      "ticker": "CAT",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Constellation Energy Corporation - Common Stock When-Issued",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/CEG.json",
+      "ticker": "CEG",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Deckers Outdoor Corporation",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/DECK.json",
+      "ticker": "DECK",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Dell Technologies Inc. Class C Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/DELL.json",
+      "ticker": "DELL",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Danaher Corporation Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/DHR.json",
+      "ticker": "DHR",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Eaton Corporation, PLC Ordinary Shares",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/ETN.json",
+      "ticker": "ETN",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Evergy, Inc.",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/EVRG.json",
+      "ticker": "EVRG",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "GE Vernova Inc. Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/GEV.json",
+      "ticker": "GEV",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Marathon Petroleum Corporation Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/MPC.json",
+      "ticker": "MPC",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Nike, Inc. Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/NKE.json",
+      "ticker": "NKE",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "NVIDIA Corporation - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/NVDA.json",
+      "ticker": "NVDA",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Palo Alto Networks, Inc.",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/PANW.json",
+      "ticker": "PANW",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "QUALCOMM Incorporated - Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/QCOM.json",
+      "ticker": "QCOM",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Vivmark Residential Common Shares of Beneficial Interest",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/VMRK.json",
+      "ticker": "VMRK",
+      "trade_count": 1
+    },
+    {
+      "issuer_name": "Vertiv Holdings, LLC Class A Common Stock",
+      "member_count": 1,
+      "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuer/VRT.json",
+      "ticker": "VRT",
+      "trade_count": 1
     }
   ],
   "public_metadata": {
     "bundle": "ptr_public_v2",
     "cache_ttl_seconds": 900,
-    "data_version": "20261216T143736Z",
+    "data_version": "20261221T210016Z",
     "environment": "testing",
-    "generated_at": "2026-12-16T14:39:05Z",
+    "generated_at": "2026-12-21T21:01:48Z",
     "project": "ptr",
     "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/issuers.json",
     "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
     "schema_version": 1,
-    "stale_after": "2026-12-16T14:54:05Z"
+    "stale_after": "2026-12-21T21:16:48Z"
   }
 }

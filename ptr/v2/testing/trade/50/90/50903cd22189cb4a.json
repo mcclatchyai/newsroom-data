@@ -1,0 +1,1090 @@
+{
+  "context_packet": {
+    "filing_id": "20038037",
+    "ingested_at": "2026-12-21T20:36:00Z",
+    "issuer_name": "Vivmark Residential Common Shares of Beneficial Interest",
+    "packet": {
+      "caveats": [
+        "PTRs are self-reported disclosures.",
+        "Dollar values are reported in ranges, not exact amounts.",
+        "A filing does not establish why a transaction was made or whether nonpublic information was used."
+      ],
+      "evidence_context": {
+        "caveats": [
+          "Evidence context is a reporter check, not evidence of motive or improper trading.",
+          "Company-to-government entity matching is conservative and should be verified before publication."
+        ],
+        "lda_context": {
+          "public_search_url": "https://lda.senate.gov/filings/public/filing/search/?client_name=Vivmark+Residential+Common+Shares+of+Beneficial+Interest",
+          "query_payload": {
+            "client_name": "Vivmark Residential Common Shares of Beneficial Interest",
+            "page_size": 5
+          },
+          "reason": "provider_error: HTTPSConnectionPool(host='lda.senate.gov', port=443): Max retries exceeded with url: /api/v1/filings/?client_name=Vivmark+Residential+Common+Shares+of+Beneficial+Interest&page_size=5 (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fad425a2d70>: Failed to resolve 'lda.senate.gov' ([Errno -2] Name or service not known)\"))",
+          "records": [],
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "source_url": "https://lda.senate.gov/api/",
+          "status": "unavailable"
+        },
+        "member_committee_context": {
+          "committees": [],
+          "confidence": 0.85,
+          "member": {
+            "bioguide_id": "N000189",
+            "district": "4",
+            "match_method": "name_state_district",
+            "name": "Dan Newhouse",
+            "state": "WA"
+          },
+          "source_url": "https://github.com/unitedstates/congress-legislators",
+          "status": "available"
+        },
+        "reporter_flags": {
+          "committee_context_available": false,
+          "committee_overlap_check_needed": false,
+          "federal_awards_found": false,
+          "lobbying_records_found": false
+        },
+        "retrieved_at": "2026-12-21T20:36:00Z",
+        "sec_issuer_identity": {
+          "cik": "0000906107",
+          "confidence": 1.0,
+          "match_method": "ticker_exact",
+          "sec_title": "VIVMARK RESIDENTIAL",
+          "source_url": "https://www.sec.gov/files/company_tickers.json",
+          "status": "available",
+          "ticker": "VMRK"
+        },
+        "source": "official",
+        "source_links": [
+          {
+            "label": "SEC EDGAR APIs",
+            "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+          },
+          {
+            "label": "SEC company tickers",
+            "url": "https://www.sec.gov/files/company_tickers.json"
+          },
+          {
+            "label": "USAspending API docs",
+            "url": "https://api.usaspending.gov/docs/"
+          },
+          {
+            "label": "LDA.gov API",
+            "url": "https://lda.senate.gov/api/"
+          },
+          {
+            "label": "unitedstates/congress-legislators",
+            "url": "https://github.com/unitedstates/congress-legislators"
+          }
+        ],
+        "status": "partial",
+        "usaspending_context": {
+          "awards": [],
+          "query_payload": {
+            "search_text": "Vivmark Residential Common Shares of Beneficial Interest"
+          },
+          "reason": "no_recipient_candidates",
+          "recipient_candidates": [],
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "selected_recipient": null,
+          "source_url": "https://api.usaspending.gov/docs/",
+          "status": "unavailable"
+        }
+      },
+      "federal_context": {
+        "bills_or_hearings": [],
+        "committee_relevance": [],
+        "lobbying_records": [],
+        "sec_company_facts": [],
+        "status": "pending",
+        "usaspending_awards": []
+      },
+      "filing_id": "20038037",
+      "issuer": {
+        "name": "Vivmark Residential Common Shares of Beneficial Interest",
+        "sec_cik": "",
+        "source": "disclosure_pdf",
+        "ticker": "VMRK"
+      },
+      "market_context": {
+        "required_fields": [
+          "price_on_transaction_date",
+          "price_on_filing_date",
+          "price_on_alert_date",
+          "pct_change_trade_to_filing",
+          "pct_change_trade_to_alert",
+          "benchmark_symbol",
+          "benchmark_pct_change",
+          "source",
+          "retrieved_at"
+        ],
+        "status": "pending"
+      },
+      "member": {
+        "bioguide_id": "",
+        "district": "WA04",
+        "name": "Hon. Dan Newhouse",
+        "state": "WA"
+      },
+      "news_context": {
+        "filtered_out_count": 0,
+        "issuer_name": "Vivmark Residential Common Shares of Beneficial Interest",
+        "min_relevance_score": 20,
+        "provider": "gdelt_doc_2_0",
+        "public_search_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Vivmark+Residential+Common+Shares+of+Beneficial+Interest%22+OR+VMRK%29&mode=artlist&format=json&startdatetime=20261127000000&enddatetime=20270201235959&maxrecords=25&sort=DateDesc",
+        "query": "(\"Vivmark Residential Common Shares of Beneficial Interest\" OR VMRK)",
+        "raw_result_count": 0,
+        "reporter_note": "Returned links are context for reporter review only. They do not establish motive, causation, wrongdoing, or use of nonpublic information.",
+        "result_count": 0,
+        "results": [],
+        "retrieved_at": "2026-12-21T20:36:00Z",
+        "schema_version": 1,
+        "source": "gdelt_doc_2_0",
+        "source_links": [],
+        "status": "no_results",
+        "ticker": "VMRK",
+        "window": {
+          "end_date": "2027-02-01",
+          "start_date": "2026-11-27"
+        }
+      },
+      "packet_version": 1,
+      "policy_context": {
+        "caveats": [
+          "Policy context is a reporter check, not evidence of motive, conflict, or wrongdoing.",
+          "Congress.gov API list endpoints are filtered locally against issuer/policy terms; verify relevant bills or hearings before publication."
+        ],
+        "committee_issuer_overlap_status": {
+          "caveat": "Use as a lead-generation check only; do not describe this as a conflict without reporting.",
+          "confidence": 0.45,
+          "matched_bill_count": 5,
+          "matched_committee_count": 0,
+          "matched_hearing_count": 5,
+          "matched_terms": [
+            "of"
+          ],
+          "status": "policy_activity_found",
+          "summary": "Congress.gov activity matched issuer/policy terms, but no member committee overlap was found in this automated pass."
+        },
+        "committee_jurisdiction_context": {
+          "committees_checked": [],
+          "confidence": 0.0,
+          "matched_committees": [],
+          "reason": "committee_context_unavailable",
+          "source_url": "https://www.congress.gov/committees",
+          "status": "unavailable"
+        },
+        "congressgov_bills": {
+          "items": [
+            {
+              "api_url": "https://api.congress.gov/v3/bill/119/s/5533?format=json",
+              "congress": 119,
+              "congressgov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5533",
+              "latest_action_date": "2026-09-24",
+              "latest_action_text": "Read twice and referred to the Committee on Finance.",
+              "matched_terms": [
+                "of"
+              ],
+              "number": "5533",
+              "title": "Segal AmeriCorps Education Award Tax Relief Act of 2026",
+              "type": "S"
+            },
+            {
+              "api_url": "https://api.congress.gov/v3/bill/119/s/3018?format=json",
+              "congress": 119,
+              "congressgov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3018",
+              "latest_action_date": "2026-07-27",
+              "latest_action_text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 499.",
+              "matched_terms": [
+                "of"
+              ],
+              "number": "3018",
+              "title": "A bill to permit visiting dignitaries and service members from Taiwan to display the flag of the Republic of China.",
+              "type": "S"
+            },
+            {
+              "api_url": "https://api.congress.gov/v3/bill/119/hr/5744?format=json",
+              "congress": 119,
+              "congressgov_url": "https://www.congress.gov/bill/119th-congress/house-bill/5744",
+              "latest_action_date": "2025-10-10",
+              "latest_action_text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+              "matched_terms": [
+                "of"
+              ],
+              "number": "5744",
+              "title": "Targeting Online Sales of Fentanyl Act",
+              "type": "HR"
+            },
+            {
+              "api_url": "https://api.congress.gov/v3/bill/119/hr/5362?format=json",
+              "congress": 119,
+              "congressgov_url": "https://www.congress.gov/bill/119th-congress/house-bill/5362",
+              "latest_action_date": "2026-12-18",
+              "latest_action_text": "Presented to President.",
+              "matched_terms": [
+                "of"
+              ],
+              "number": "5362",
+              "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
+              "type": "HR"
+            },
+            {
+              "api_url": "https://api.congress.gov/v3/bill/119/hconres/29?format=json",
+              "congress": 119,
+              "congressgov_url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/29",
+              "latest_action_date": "2025-04-21",
+              "latest_action_text": "Referred to the House Committee on Foreign Affairs.",
+              "matched_terms": [
+                "of"
+              ],
+              "number": "29",
+              "title": "Expressing support for the withdrawal of the United States from the Paris Agreement.",
+              "type": "HCONRES"
+            }
+          ],
+          "public_search_url": "https://www.congress.gov/search?q=vmrk+OR+vivmark+OR+residential+OR+shares+OR+of",
+          "query_payload": {
+            "congresses": [
+              119,
+              118
+            ],
+            "limit": 50,
+            "terms": [
+              "vmrk",
+              "vivmark",
+              "residential",
+              "shares",
+              "of"
+            ]
+          },
+          "reason": "matched_terms",
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "source_url": "https://api.congress.gov/",
+          "status": "available"
+        },
+        "congressgov_hearings": {
+          "items": [
+            {
+              "api_url": "",
+              "chamber": "House",
+              "committee_names": [],
+              "congress": 119,
+              "date": "2026-07-15T14:00:00Z",
+              "event_id": "119470",
+              "matched_terms": [
+                "of"
+              ],
+              "meeting_status": "Scheduled",
+              "title": "Three Pieces of Legislation",
+              "type": "Markup"
+            },
+            {
+              "api_url": "",
+              "chamber": "House",
+              "committee_names": [],
+              "congress": 119,
+              "date": "2026-12-16T15:15:00Z",
+              "event_id": "119642",
+              "matched_terms": [
+                "of"
+              ],
+              "meeting_status": "Scheduled",
+              "title": "“Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell”",
+              "type": "Hearing"
+            },
+            {
+              "api_url": "",
+              "chamber": "House",
+              "committee_names": [],
+              "congress": 119,
+              "date": "2026-12-23T15:00:00Z",
+              "event_id": "119644",
+              "matched_terms": [
+                "of"
+              ],
+              "meeting_status": "Scheduled",
+              "title": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+              "type": "Hearing"
+            },
+            {
+              "api_url": "",
+              "chamber": "House",
+              "committee_names": [],
+              "congress": 119,
+              "date": "2026-12-16T15:00:00Z",
+              "event_id": "119643",
+              "matched_terms": [
+                "of"
+              ],
+              "meeting_status": "Scheduled",
+              "title": "\"For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture\"",
+              "type": "Hearing"
+            },
+            {
+              "api_url": "",
+              "chamber": "House",
+              "committee_names": [],
+              "congress": 119,
+              "date": "2026-12-15T15:15:00Z",
+              "event_id": "119639",
+              "matched_terms": [
+                "of"
+              ],
+              "meeting_status": "Scheduled",
+              "title": "\"The Power of Employee Ownership\"",
+              "type": "Hearing"
+            }
+          ],
+          "public_search_url": "https://www.congress.gov/search?q=vmrk+OR+vivmark+OR+residential+OR+shares+OR+of",
+          "query_payload": {
+            "chambers": [
+              "house",
+              "senate"
+            ],
+            "congresses": [
+              119,
+              118
+            ],
+            "limit": 50,
+            "terms": [
+              "vmrk",
+              "vivmark",
+              "residential",
+              "shares",
+              "of"
+            ]
+          },
+          "reason": "matched_terms",
+          "retrieved_at": "2026-12-21T20:36:00Z",
+          "source_url": "https://api.congress.gov/",
+          "status": "available"
+        },
+        "issuer_policy_terms": [
+          {
+            "confidence": 0.65,
+            "source": "ticker",
+            "term": "vmrk"
+          },
+          {
+            "confidence": 0.6,
+            "source": "issuer_name",
+            "term": "vivmark"
+          },
+          {
+            "confidence": 0.6,
+            "source": "issuer_name",
+            "term": "residential"
+          },
+          {
+            "confidence": 0.6,
+            "source": "issuer_name",
+            "term": "shares"
+          },
+          {
+            "confidence": 0.6,
+            "source": "issuer_name",
+            "term": "of"
+          }
+        ],
+        "reporter_flags": {
+          "committee_policy_overlap_check_needed": false,
+          "congressgov_bills_found": true,
+          "congressgov_hearings_found": true
+        },
+        "retrieved_at": "2026-12-21T20:36:00Z",
+        "source": "official",
+        "source_links": [
+          {
+            "label": "Congress.gov API",
+            "url": "https://api.congress.gov/"
+          },
+          {
+            "label": "Congress.gov committees",
+            "url": "https://www.congress.gov/committees"
+          },
+          {
+            "label": "Congress.gov search",
+            "url": "https://www.congress.gov/search"
+          }
+        ],
+        "status": "available"
+      },
+      "reporter_checks": [
+        "Verify who directed the trade and whether the account is adviser-managed.",
+        "Compare transaction timing with company news, hearings, legislation, federal awards, and lobbying records.",
+        "Treat committee/company overlap as context to verify, not proof of motive."
+      ],
+      "source_links": [
+        {
+          "label": "Source disclosure PDF",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+        },
+        {
+          "label": "House Ethics PTR guidance",
+          "url": "https://ethics.house.gov/periodic-transaction-report-calculator/"
+        },
+        {
+          "label": "USAspending API docs",
+          "url": "https://api.usaspending.gov/docs/"
+        },
+        {
+          "label": "Senate LDA downloadable data",
+          "url": "https://www.senate.gov/legislative/Public_Disclosure/database_download.htm"
+        },
+        {
+          "label": "SEC EDGAR APIs",
+          "url": "https://www.sec.gov/edgar/sec-api-documentation"
+        }
+      ],
+      "status": "source_only",
+      "transaction": {
+        "action": "Sale",
+        "amount_range": "$1,001 - $15,000",
+        "disclosure_lag_days": 7,
+        "estimated_max": 15000,
+        "estimated_min": 1001,
+        "filed_after_due_date": false,
+        "filing_date": "12/18/2026",
+        "notification_date": "12/11/2026",
+        "owner": "SP",
+        "page": 4,
+        "source_pdf": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+        "source_quote": "S 12/11/2026 $1,001 - $15,000",
+        "stock_act_due_date": "2027-01-10",
+        "transaction_date": "12/11/2026"
+      },
+      "transaction_id": "50903cd22189cb4a"
+    },
+    "packet_version": 1,
+    "schema_version": "1",
+    "source_links": [
+      {
+        "label": "Source disclosure PDF",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "label": "House Ethics PTR guidance",
+        "url": "https://ethics.house.gov/periodic-transaction-report-calculator/"
+      },
+      {
+        "label": "USAspending API docs",
+        "url": "https://api.usaspending.gov/docs/"
+      },
+      {
+        "label": "Senate LDA downloadable data",
+        "url": "https://www.senate.gov/legislative/Public_Disclosure/database_download.htm"
+      },
+      {
+        "label": "SEC EDGAR APIs",
+        "url": "https://www.sec.gov/edgar/sec-api-documentation"
+      }
+    ],
+    "status": "source_only",
+    "ticker": "VMRK",
+    "transaction_id": "50903cd22189cb4a"
+  },
+  "evidence_context": {
+    "caveats": [
+      "Evidence context is a reporter check, not evidence of motive or improper trading.",
+      "Company-to-government entity matching is conservative and should be verified before publication."
+    ],
+    "lda_context": {
+      "public_search_url": "https://lda.senate.gov/filings/public/filing/search/?client_name=Vivmark+Residential+Common+Shares+of+Beneficial+Interest",
+      "query_payload": {
+        "client_name": "Vivmark Residential Common Shares of Beneficial Interest",
+        "page_size": 5
+      },
+      "reason": "provider_error: HTTPSConnectionPool(host='lda.senate.gov', port=443): Max retries exceeded with url: /api/v1/filings/?client_name=Vivmark+Residential+Common+Shares+of+Beneficial+Interest&page_size=5 (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fad425a2d70>: Failed to resolve 'lda.senate.gov' ([Errno -2] Name or service not known)\"))",
+      "records": [],
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "source_url": "https://lda.senate.gov/api/",
+      "status": "unavailable"
+    },
+    "member_committee_context": {
+      "committees": [],
+      "confidence": 0.85,
+      "member": {
+        "bioguide_id": "N000189",
+        "district": "4",
+        "match_method": "name_state_district",
+        "name": "Dan Newhouse",
+        "state": "WA"
+      },
+      "source_url": "https://github.com/unitedstates/congress-legislators",
+      "status": "available"
+    },
+    "reporter_flags": {
+      "committee_context_available": false,
+      "committee_overlap_check_needed": false,
+      "federal_awards_found": false,
+      "lobbying_records_found": false
+    },
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "sec_issuer_identity": {
+      "cik": "0000906107",
+      "confidence": 1.0,
+      "match_method": "ticker_exact",
+      "sec_title": "VIVMARK RESIDENTIAL",
+      "source_url": "https://www.sec.gov/files/company_tickers.json",
+      "status": "available",
+      "ticker": "VMRK"
+    },
+    "source": "official",
+    "source_links": [
+      {
+        "label": "SEC EDGAR APIs",
+        "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+      },
+      {
+        "label": "SEC company tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json"
+      },
+      {
+        "label": "USAspending API docs",
+        "url": "https://api.usaspending.gov/docs/"
+      },
+      {
+        "label": "LDA.gov API",
+        "url": "https://lda.senate.gov/api/"
+      },
+      {
+        "label": "unitedstates/congress-legislators",
+        "url": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "status": "partial",
+    "usaspending_context": {
+      "awards": [],
+      "query_payload": {
+        "search_text": "Vivmark Residential Common Shares of Beneficial Interest"
+      },
+      "reason": "no_recipient_candidates",
+      "recipient_candidates": [],
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "selected_recipient": null,
+      "source_url": "https://api.usaspending.gov/docs/",
+      "status": "unavailable"
+    }
+  },
+  "filing": {
+    "action_counts": {
+      "Purchase": 19,
+      "S (partial)": 4,
+      "Sale": 4
+    },
+    "action_counts_json": "{\"Purchase\": 19, \"S (partial)\": 4, \"Sale\": 4}",
+    "disclosure_lag_days": 7,
+    "district": "WA04",
+    "estimated_max_total": 405000,
+    "estimated_min_total": 27027,
+    "filing_date": "12/18/2026",
+    "filing_id": "20038037",
+    "filing_type": "P",
+    "ingested_at": "2026-12-21T20:36:00Z",
+    "member_name": "Hon. Dan Newhouse",
+    "pdf_sha256": "44579d4a4863f31c59b644fc6bce933ab1e1e13c4d2e2450cbed0f83623fa752",
+    "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+    "possible_late": false,
+    "schema_version": "1",
+    "source": "house_disclosure_pdf",
+    "state": "WA",
+    "tickers": [
+      "ACN",
+      "AEIS",
+      "AMD",
+      "ALB",
+      "AEE",
+      "AXP",
+      "AAPL",
+      "AMAT",
+      "ADSK",
+      "BKR",
+      "BKNG",
+      "AVGO",
+      "CAT",
+      "CEG",
+      "DHR",
+      "DECK",
+      "DELL",
+      "ETN",
+      "EVRG",
+      "GEV",
+      "MPC",
+      "NKE",
+      "NVDA",
+      "PANW",
+      "QCOM",
+      "VRT",
+      "VMRK"
+    ],
+    "tickers_json": "[\"ACN\", \"AEIS\", \"AMD\", \"ALB\", \"AEE\", \"AXP\", \"AAPL\", \"AMAT\", \"ADSK\", \"BKR\", \"BKNG\", \"AVGO\", \"CAT\", \"CEG\", \"DHR\", \"DECK\", \"DELL\", \"ETN\", \"EVRG\", \"GEV\", \"MPC\", \"NKE\", \"NVDA\", \"PANW\", \"QCOM\", \"VRT\", \"VMRK\"]",
+    "transaction_count": 27,
+    "transaction_date_max": "2026-12-11",
+    "transaction_date_min": "2026-12-11"
+  },
+  "insight_candidate": {
+    "action": "Sale",
+    "action_type": "sale",
+    "amount_range": "$1,001 - $15,000",
+    "article_starter": {
+      "caveat": "The disclosure does not establish why the transaction occurred, whether the member directed it, or whether any nonpublic information was involved.",
+      "dek": "The disclosure includes a reported sale; no high-signal evidence flags were found.",
+      "evidence_context": "The evidence context flags that Congress.gov bill context is present, Congress.gov hearing context is present.",
+      "headline_candidate": "Hon. Dan Newhouse's VMRK sale",
+      "lede": "Hon. Dan Newhouse reported a sale of Vivmark Residential Common Shares of Beneficial Interest (VMRK) through SP on Dec 11, 2026, according to a periodic transaction report filed Dec 18, 2026.",
+      "market_context": "Market movement is unavailable for this transaction.",
+      "news_context": "No ranked company-news links are available for this transaction.",
+      "nut_graf": "The transaction was reported in the $1,001 - $15,000 range. PTR dollar values are ranges, so the filing does not show an exact purchase or sale amount.",
+      "reporter_checks": [
+        "Confirm the trade details against the source disclosure PDF.",
+        "Ask the member's office whether the transaction was directed by the member, spouse, adviser, or blind trust.",
+        "Check whether the issuer had legislation, contracts, enforcement issues, or lobbying before committees relevant to the member.",
+        "Do not state motive, profit, or misuse of nonpublic information without independent reporting."
+      ],
+      "status": "reporter_draft_not_publication_ready"
+    },
+    "asset_type": "ptr_insight_candidate",
+    "dek": "The disclosure includes a reported sale; no high-signal evidence flags were found.",
+    "disclosure_lag_days": 7.0,
+    "district": "WA04",
+    "evidence_flags": {
+      "committee_context_available": false,
+      "committee_overlap_check_needed": false,
+      "committee_policy_overlap_check_needed": false,
+      "congressgov_bills_found": true,
+      "congressgov_hearings_found": true,
+      "federal_awards_found": false,
+      "lobbying_records_found": false
+    },
+    "filing_date": "12/18/2026",
+    "filing_id": "20038037",
+    "grounded_summary": "Hon. Dan Newhouse reported a sale of Vivmark Residential Common Shares of Beneficial Interest (VMRK) through SP on Dec 11, 2026, according to a periodic transaction report filed Dec 18, 2026. The transaction was reported in the $1,001 - $15,000 range. PTR dollar values are ranges, so the filing does not show an exact purchase or sale amount. Market movement is unavailable for this transaction. The evidence context flags that Congress.gov bill context is present, Congress.gov hearing context is present. No ranked company-news links are available for this transaction. The disclosure does not establish why the transaction occurred, whether the member directed it, or whether any nonpublic information was involved.",
+    "headline": "Hon. Dan Newhouse's VMRK sale",
+    "issuer_name": "Vivmark Residential Common Shares of Beneficial Interest",
+    "market_context": {
+      "filing_date_close": null,
+      "filing_date_price_date": null,
+      "latest_close": null,
+      "latest_price_date": null,
+      "percent_change_trade_to_filing": null,
+      "percent_change_trade_to_latest": null,
+      "publication_license_status": "confirmed",
+      "publication_ready": false,
+      "source": "finazon_us_stocks_essential",
+      "status": "unavailable",
+      "trade_date_close": null,
+      "trade_date_price_date": null
+    },
+    "member_name": "Hon. Dan Newhouse",
+    "news_context": {
+      "provider": "gdelt_doc_2_0",
+      "query": "(\"Vivmark Residential Common Shares of Beneficial Interest\" OR VMRK)",
+      "result_count": 0,
+      "results": [],
+      "status": "no_results",
+      "window": {
+        "end_date": "2027-02-01",
+        "start_date": "2026-11-27"
+      }
+    },
+    "owner": "SP",
+    "reporter_checks": [
+      "Confirm the trade details against the source disclosure PDF.",
+      "Ask the member's office whether the transaction was directed by the member, spouse, adviser, or blind trust.",
+      "Check whether the issuer had legislation, contracts, enforcement issues, or lobbying before committees relevant to the member.",
+      "Do not state motive, profit, or misuse of nonpublic information without independent reporting."
+    ],
+    "schema_version": 1,
+    "score": 4,
+    "score_reasons": [
+      "Congress.gov bill context was found",
+      "Congress.gov hearing context was found"
+    ],
+    "slug": "hon-dan-newhouse-vmrk-sale-12-11-2026-50903cd22189cb4a",
+    "source_links": [
+      {
+        "label": "Source disclosure PDF",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "label": "SEC EDGAR APIs",
+        "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+      },
+      {
+        "label": "SEC company tickers",
+        "url": "https://www.sec.gov/files/company_tickers.json"
+      },
+      {
+        "label": "USAspending API docs",
+        "url": "https://api.usaspending.gov/docs/"
+      },
+      {
+        "label": "LDA.gov API",
+        "url": "https://lda.senate.gov/api/"
+      },
+      {
+        "label": "unitedstates/congress-legislators",
+        "url": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "label": "Policy/context: Congress.gov API",
+        "url": "https://api.congress.gov/"
+      },
+      {
+        "label": "Policy/context: Congress.gov committees",
+        "url": "https://www.congress.gov/committees"
+      },
+      {
+        "label": "Policy/context: Congress.gov search",
+        "url": "https://www.congress.gov/search"
+      }
+    ],
+    "state": "WA",
+    "status": "candidate",
+    "ticker": "VMRK",
+    "trade_date": "12/11/2026",
+    "transaction_id": "50903cd22189cb4a"
+  },
+  "market_context": {
+    "adjusted_price_mode": "adjust=all",
+    "benchmark_symbol": "SPY",
+    "chart": {
+      "markers": [],
+      "series": []
+    },
+    "publication_license_status": "confirmed",
+    "publication_ready": false,
+    "reason": "provider_error: Finazon request failed for VMRK: status=429",
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "source": "finazon_us_stocks_essential",
+    "status": "unavailable",
+    "ticker": "VMRK"
+  },
+  "news_context": {
+    "filtered_out_count": 0,
+    "issuer_name": "Vivmark Residential Common Shares of Beneficial Interest",
+    "min_relevance_score": 20,
+    "provider": "gdelt_doc_2_0",
+    "public_search_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Vivmark+Residential+Common+Shares+of+Beneficial+Interest%22+OR+VMRK%29&mode=artlist&format=json&startdatetime=20261127000000&enddatetime=20270201235959&maxrecords=25&sort=DateDesc",
+    "query": "(\"Vivmark Residential Common Shares of Beneficial Interest\" OR VMRK)",
+    "raw_result_count": 0,
+    "reporter_note": "Returned links are context for reporter review only. They do not establish motive, causation, wrongdoing, or use of nonpublic information.",
+    "result_count": 0,
+    "results": [],
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "schema_version": 1,
+    "source": "gdelt_doc_2_0",
+    "source_links": [],
+    "status": "no_results",
+    "ticker": "VMRK",
+    "window": {
+      "end_date": "2027-02-01",
+      "start_date": "2026-11-27"
+    }
+  },
+  "policy_context": {
+    "caveats": [
+      "Policy context is a reporter check, not evidence of motive, conflict, or wrongdoing.",
+      "Congress.gov API list endpoints are filtered locally against issuer/policy terms; verify relevant bills or hearings before publication."
+    ],
+    "committee_issuer_overlap_status": {
+      "caveat": "Use as a lead-generation check only; do not describe this as a conflict without reporting.",
+      "confidence": 0.45,
+      "matched_bill_count": 5,
+      "matched_committee_count": 0,
+      "matched_hearing_count": 5,
+      "matched_terms": [
+        "of"
+      ],
+      "status": "policy_activity_found",
+      "summary": "Congress.gov activity matched issuer/policy terms, but no member committee overlap was found in this automated pass."
+    },
+    "committee_jurisdiction_context": {
+      "committees_checked": [],
+      "confidence": 0.0,
+      "matched_committees": [],
+      "reason": "committee_context_unavailable",
+      "source_url": "https://www.congress.gov/committees",
+      "status": "unavailable"
+    },
+    "congressgov_bills": {
+      "items": [
+        {
+          "api_url": "https://api.congress.gov/v3/bill/119/s/5533?format=json",
+          "congress": 119,
+          "congressgov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5533",
+          "latest_action_date": "2026-09-24",
+          "latest_action_text": "Read twice and referred to the Committee on Finance.",
+          "matched_terms": [
+            "of"
+          ],
+          "number": "5533",
+          "title": "Segal AmeriCorps Education Award Tax Relief Act of 2026",
+          "type": "S"
+        },
+        {
+          "api_url": "https://api.congress.gov/v3/bill/119/s/3018?format=json",
+          "congress": 119,
+          "congressgov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3018",
+          "latest_action_date": "2026-07-27",
+          "latest_action_text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 499.",
+          "matched_terms": [
+            "of"
+          ],
+          "number": "3018",
+          "title": "A bill to permit visiting dignitaries and service members from Taiwan to display the flag of the Republic of China.",
+          "type": "S"
+        },
+        {
+          "api_url": "https://api.congress.gov/v3/bill/119/hr/5744?format=json",
+          "congress": 119,
+          "congressgov_url": "https://www.congress.gov/bill/119th-congress/house-bill/5744",
+          "latest_action_date": "2025-10-10",
+          "latest_action_text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "matched_terms": [
+            "of"
+          ],
+          "number": "5744",
+          "title": "Targeting Online Sales of Fentanyl Act",
+          "type": "HR"
+        },
+        {
+          "api_url": "https://api.congress.gov/v3/bill/119/hr/5362?format=json",
+          "congress": 119,
+          "congressgov_url": "https://www.congress.gov/bill/119th-congress/house-bill/5362",
+          "latest_action_date": "2026-12-18",
+          "latest_action_text": "Presented to President.",
+          "matched_terms": [
+            "of"
+          ],
+          "number": "5362",
+          "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
+          "type": "HR"
+        },
+        {
+          "api_url": "https://api.congress.gov/v3/bill/119/hconres/29?format=json",
+          "congress": 119,
+          "congressgov_url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/29",
+          "latest_action_date": "2025-04-21",
+          "latest_action_text": "Referred to the House Committee on Foreign Affairs.",
+          "matched_terms": [
+            "of"
+          ],
+          "number": "29",
+          "title": "Expressing support for the withdrawal of the United States from the Paris Agreement.",
+          "type": "HCONRES"
+        }
+      ],
+      "public_search_url": "https://www.congress.gov/search?q=vmrk+OR+vivmark+OR+residential+OR+shares+OR+of",
+      "query_payload": {
+        "congresses": [
+          119,
+          118
+        ],
+        "limit": 50,
+        "terms": [
+          "vmrk",
+          "vivmark",
+          "residential",
+          "shares",
+          "of"
+        ]
+      },
+      "reason": "matched_terms",
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "source_url": "https://api.congress.gov/",
+      "status": "available"
+    },
+    "congressgov_hearings": {
+      "items": [
+        {
+          "api_url": "",
+          "chamber": "House",
+          "committee_names": [],
+          "congress": 119,
+          "date": "2026-07-15T14:00:00Z",
+          "event_id": "119470",
+          "matched_terms": [
+            "of"
+          ],
+          "meeting_status": "Scheduled",
+          "title": "Three Pieces of Legislation",
+          "type": "Markup"
+        },
+        {
+          "api_url": "",
+          "chamber": "House",
+          "committee_names": [],
+          "congress": 119,
+          "date": "2026-12-16T15:15:00Z",
+          "event_id": "119642",
+          "matched_terms": [
+            "of"
+          ],
+          "meeting_status": "Scheduled",
+          "title": "“Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell”",
+          "type": "Hearing"
+        },
+        {
+          "api_url": "",
+          "chamber": "House",
+          "committee_names": [],
+          "congress": 119,
+          "date": "2026-12-23T15:00:00Z",
+          "event_id": "119644",
+          "matched_terms": [
+            "of"
+          ],
+          "meeting_status": "Scheduled",
+          "title": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+          "type": "Hearing"
+        },
+        {
+          "api_url": "",
+          "chamber": "House",
+          "committee_names": [],
+          "congress": 119,
+          "date": "2026-12-16T15:00:00Z",
+          "event_id": "119643",
+          "matched_terms": [
+            "of"
+          ],
+          "meeting_status": "Scheduled",
+          "title": "\"For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture\"",
+          "type": "Hearing"
+        },
+        {
+          "api_url": "",
+          "chamber": "House",
+          "committee_names": [],
+          "congress": 119,
+          "date": "2026-12-15T15:15:00Z",
+          "event_id": "119639",
+          "matched_terms": [
+            "of"
+          ],
+          "meeting_status": "Scheduled",
+          "title": "\"The Power of Employee Ownership\"",
+          "type": "Hearing"
+        }
+      ],
+      "public_search_url": "https://www.congress.gov/search?q=vmrk+OR+vivmark+OR+residential+OR+shares+OR+of",
+      "query_payload": {
+        "chambers": [
+          "house",
+          "senate"
+        ],
+        "congresses": [
+          119,
+          118
+        ],
+        "limit": 50,
+        "terms": [
+          "vmrk",
+          "vivmark",
+          "residential",
+          "shares",
+          "of"
+        ]
+      },
+      "reason": "matched_terms",
+      "retrieved_at": "2026-12-21T20:36:00Z",
+      "source_url": "https://api.congress.gov/",
+      "status": "available"
+    },
+    "issuer_policy_terms": [
+      {
+        "confidence": 0.65,
+        "source": "ticker",
+        "term": "vmrk"
+      },
+      {
+        "confidence": 0.6,
+        "source": "issuer_name",
+        "term": "vivmark"
+      },
+      {
+        "confidence": 0.6,
+        "source": "issuer_name",
+        "term": "residential"
+      },
+      {
+        "confidence": 0.6,
+        "source": "issuer_name",
+        "term": "shares"
+      },
+      {
+        "confidence": 0.6,
+        "source": "issuer_name",
+        "term": "of"
+      }
+    ],
+    "reporter_flags": {
+      "committee_policy_overlap_check_needed": false,
+      "congressgov_bills_found": true,
+      "congressgov_hearings_found": true
+    },
+    "retrieved_at": "2026-12-21T20:36:00Z",
+    "source": "official",
+    "source_links": [
+      {
+        "label": "Congress.gov API",
+        "url": "https://api.congress.gov/"
+      },
+      {
+        "label": "Congress.gov committees",
+        "url": "https://www.congress.gov/committees"
+      },
+      {
+        "label": "Congress.gov search",
+        "url": "https://www.congress.gov/search"
+      }
+    ],
+    "status": "available"
+  },
+  "public_metadata": {
+    "bundle": "ptr_public_v2",
+    "cache_ttl_seconds": 900,
+    "data_version": "20261221T210016Z",
+    "environment": "testing",
+    "generated_at": "2026-12-21T21:01:48Z",
+    "project": "ptr",
+    "public_url": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade/50/90/50903cd22189cb4a.json",
+    "refresh_policy": "This static file is refreshed by the backend pipeline; readers do not query paid or credentialed APIs.",
+    "schema_version": 1,
+    "stale_after": "2026-12-21T21:16:48Z"
+  },
+  "public_urls": {
+    "filing": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/filing/20/03/20038037.json",
+    "manifest": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/manifest.json",
+    "self": "https://mcclatchyai.github.io/newsroom-data/ptr/v2/testing/trade/50/90/50903cd22189cb4a.json"
+  },
+  "transaction": {
+    "action": "Sale",
+    "amount_range": "$1,001 - $15,000",
+    "disclosure_lag_days": 7,
+    "district": "WA04",
+    "estimated_max": 15000,
+    "estimated_min": 1001,
+    "filed_after_due_date": false,
+    "filing_date": "12/18/2026",
+    "filing_id": "20038037",
+    "filing_type": "P",
+    "ingested_at": "2026-12-21T20:36:00Z",
+    "issuer_name": "Vivmark Residential Common Shares of Beneficial Interest",
+    "member_name": "Hon. Dan Newhouse",
+    "notification_date": "12/11/2026",
+    "owner": "SP",
+    "page": 4,
+    "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+    "schema_version": "1",
+    "source": "house_disclosure_pdf",
+    "source_quote": "S 12/11/2026 $1,001 - $15,000",
+    "state": "WA",
+    "stock_act_due_date": "2027-01-10",
+    "ticker": "VMRK",
+    "transaction_date": "12/11/2026",
+    "transaction_id": "50903cd22189cb4a"
+  }
+}
