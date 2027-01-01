@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
-  "datedMap": "https://mcclatchyai.github.io/newsroom-data/maps/fort-worth-code-violations/v1/testing/current/city-windows-2026-12-31-34e3d69b316b28e9f7cb/map.html",
-  "datedPreview": "https://mcclatchyai.github.io/newsroom-data/maps/fort-worth-code-violations/v1/testing/current/city-windows-2026-12-31-34e3d69b316b28e9f7cb/preview.html",
+  "date": "2027-01-01",
+  "datedMap": "https://mcclatchyai.github.io/newsroom-data/maps/fort-worth-code-violations/v1/testing/current/city-windows-2027-01-01-54c756cf339199bf9f96/map.html",
+  "datedPreview": "https://mcclatchyai.github.io/newsroom-data/maps/fort-worth-code-violations/v1/testing/current/city-windows-2027-01-01-54c756cf339199bf9f96/preview.html",
   "defaultDays": 15,
-  "mapSha256": "1953c4373d0f09254bdcbb3e73c01f634026edf8a76f2d2688d9a2eb8488962f",
-  "windowsSha256": "ce97872749c31ca919bd3a24bbc6ca035050da384fd220d0b5bff599d4e97654"
+  "mapSha256": "710446fcc3cfa11ecb08454ac45511e6ae37dc952ab11f315be88224ad5353df",
+  "windowsSha256": "2db792f37fcbaba95bbb2581171115cb6996955e23bda239596287700a057935"
 }
